@@ -22,7 +22,7 @@ Berisi data sumber per indikator (pendidikan, internet sekolah, kepemilikan komp
 - `funnel_partisipasi_jenjang.csv` — Data partisipasi pendidikan lintas jenjang (SD, SMP, SMA, PT).
 - `heatmap_jenjang_pendidikan.csv` — Matriks indikator menurut jenjang pendidikan.
 - `koordinat_spasial_38_provinsi.csv` — Koordinat pusat 38 provinsi.
-- `indonesia_38_provinsi_polygons.geojson` & `indonesia_38_provinsi_topojson.json` — Peta batas 38 provinsi.
+- `indonesia_38_provinsi_polygons.geojson` & `indonesia_38_provinsi_topojson.json` — Peta batas 38 provinsi (*static basemap asset* yang diadaptasi dari [`denyherianto/indonesia-geojson-topojson-maps-with-38-provinces`](https://github.com/denyherianto/indonesia-geojson-topojson-maps-with-38-provinces) dengan penyesuaian atribut `Provinsi` untuk kebutuhan *join* visualisasi).
 
 ### 3. `notebooks/`
 Seluruh notebook telah dieksekusi dan menyimpan output cell masing-masing:

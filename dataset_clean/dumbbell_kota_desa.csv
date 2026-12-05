@@ -1,0 +1,419 @@
+Tahun,Provinsi,Pulau,Cluster,Skor_IKPD,Internet_Perkotaan,Internet_Perdesaan,Gap_Internet_Kota_Desa,Komputer_RT_Perkotaan,Komputer_RT_Perdesaan,Gap_Komputer_Kota_Desa,Kemiskinan_P0_Perkotaan,Kemiskinan_P0_Perdesaan,Gap_Kemiskinan_Desa_Kota
+2015,ACEH,Sumatera,Klaster 2: Transisi Menengah,54.06,28.4,9.9,18.5,34.72,9.85,24.87,10.92,19.56,8.64
+2016,ACEH,Sumatera,Klaster 2: Transisi Menengah,53.1,32.37,11.14,21.23,34.91,10.45,24.46,10.79,18.8,8.01
+2017,ACEH,Sumatera,Klaster 2: Transisi Menengah,55.01,36.65,16.93,19.72,35.49,11.29,24.2,10.42,18.36,7.94
+2018,ACEH,Sumatera,Klaster 2: Transisi Menengah,58.15,46.06,23.64,22.42,36.68,11.77,24.91,9.63,18.52,8.89
+2019,ACEH,Sumatera,Klaster 2: Transisi Menengah,58.22,49.43,28.93,20.5,30.49,10.61,19.88,9.47,17.68,8.21
+2020,ACEH,Sumatera,Klaster 2: Transisi Menengah,60.06,57.41,35.41,22.0,31.12,10.7,20.42,10.31,17.96,7.65
+2021,ACEH,Sumatera,Klaster 2: Transisi Menengah,62.05,61.92,42.86,19.06,29.75,8.61,21.14,10.58,18.04,7.46
+2022,ACEH,Sumatera,Klaster 2: Transisi Menengah,61.74,62.74,48.42,14.32,24.01,8.38,15.63,10.35,17.06,6.71
+2023,ACEH,Sumatera,Klaster 2: Transisi Menengah,63.78,69.43,53.93,15.5,25.06,9.58,15.48,9.79,16.92,7.13
+2024,ACEH,Sumatera,Klaster 2: Transisi Menengah,64.9,70.8,58.66,12.14,26.55,9.47,17.08,8.37,14.99,6.62
+2025,ACEH,Sumatera,Klaster 2: Transisi Menengah,65.65,70.8,58.66,12.14,26.55,9.47,17.08,8.15,14.51,6.36
+2015,SUMATERA UTARA,Sumatera,Klaster 2: Transisi Menengah,52.49,25.01,10.33,14.68,22.01,6.78,15.23,10.51,11.06,0.55
+2016,SUMATERA UTARA,Sumatera,Klaster 2: Transisi Menengah,54.74,28.18,12.44,15.74,23.22,6.71,16.51,9.69,10.86,1.17
+2017,SUMATERA UTARA,Sumatera,Klaster 2: Transisi Menengah,56.23,36.67,18.13,18.54,21.03,7.31,13.72,8.96,9.62,0.66
+2018,SUMATERA UTARA,Sumatera,Klaster 2: Transisi Menengah,59.44,43.84,23.4,20.44,23.8,8.66,15.14,8.84,9.05,0.21
+2019,SUMATERA UTARA,Sumatera,Klaster 2: Transisi Menengah,61.07,50.8,30.04,20.76,21.67,8.64,13.03,8.39,8.93,0.54
+2020,SUMATERA UTARA,Sumatera,Klaster 2: Transisi Menengah,62.23,56.61,37.75,18.86,21.41,8.55,12.86,9.25,9.02,-0.23
+2021,SUMATERA UTARA,Sumatera,Klaster 2: Transisi Menengah,63.24,67.04,49.3,17.74,21.27,8.96,12.31,8.68,8.26,-0.42
+2022,SUMATERA UTARA,Sumatera,Klaster 2: Transisi Menengah,65.61,70.43,59.55,10.88,20.95,8.24,12.71,8.63,7.96,-0.67
+2023,SUMATERA UTARA,Sumatera,Klaster 2: Transisi Menengah,65.74,74.68,64.48,10.2,20.12,9.19,10.93,8.23,8.03,-0.2
+2024,SUMATERA UTARA,Sumatera,Klaster 2: Transisi Menengah,66.08,77.43,69.69,7.74,20.6,8.43,12.17,7.01,7.44,0.43
+2025,SUMATERA UTARA,Sumatera,Klaster 2: Transisi Menengah,67.2,77.43,69.69,7.74,20.6,8.43,12.17,7.16,7.35,0.19
+2015,SUMATERA BARAT,Sumatera,Klaster 2: Transisi Menengah,59.42,35.98,14.12,21.86,37.55,11.69,25.86,5.73,7.35,1.62
+2016,SUMATERA BARAT,Sumatera,Klaster 2: Transisi Menengah,60.26,38.4,15.77,22.63,35.21,11.21,24.0,5.52,8.27,2.75
+2017,SUMATERA BARAT,Sumatera,Klaster 2: Transisi Menengah,60.39,42.97,20.11,22.86,34.07,10.6,23.47,5.11,7.94,2.83
+2018,SUMATERA BARAT,Sumatera,Klaster 2: Transisi Menengah,63.87,48.54,26.95,21.59,34.48,13.25,21.23,4.99,7.9,2.91
+2019,SUMATERA BARAT,Sumatera,Klaster 2: Transisi Menengah,64.84,52.88,30.65,22.23,32.94,10.6,22.34,4.71,7.69,2.98
+2020,SUMATERA BARAT,Sumatera,Klaster 2: Transisi Menengah,64.54,56.95,36.89,20.06,31.37,11.2,20.17,5.22,7.83,2.61
+2021,SUMATERA BARAT,Sumatera,Klaster 2: Transisi Menengah,67.21,68.29,48.27,20.02,33.01,12.23,20.78,4.83,7.23,2.4
+2022,SUMATERA BARAT,Sumatera,Klaster 2: Transisi Menengah,66.55,70.14,57.82,12.32,28.22,12.2,16.02,4.9,7.2,2.3
+2023,SUMATERA BARAT,Sumatera,Klaster 2: Transisi Menengah,67.38,74.35,62.85,11.5,28.48,10.99,17.49,4.67,7.23,2.56
+2024,SUMATERA BARAT,Sumatera,Klaster 2: Transisi Menengah,69.03,79.16,69.78,9.38,28.84,11.83,17.01,4.16,6.79,2.63
+2025,SUMATERA BARAT,Sumatera,Klaster 2: Transisi Menengah,69.51,79.16,69.78,9.38,28.84,11.83,17.01,3.75,7.03,3.28
+2015,RIAU,Sumatera,Klaster 2: Transisi Menengah,56.04,37.99,13.6,24.39,35.98,12.0,23.98,7.05,9.95,2.9
+2016,RIAU,Sumatera,Klaster 2: Transisi Menengah,56.75,41.08,16.14,24.94,36.45,12.06,24.39,6.38,8.51,2.13
+2017,RIAU,Sumatera,Klaster 2: Transisi Menengah,58.18,46.08,22.93,23.15,33.53,13.03,20.5,6.55,7.99,1.44
+2018,RIAU,Sumatera,Klaster 2: Transisi Menengah,61.46,53.64,30.7,22.94,35.39,14.24,21.15,6.25,7.86,1.61
+2019,RIAU,Sumatera,Klaster 2: Transisi Menengah,61.84,57.5,36.45,21.05,31.0,11.35,19.65,6.0,7.51,1.51
+2020,RIAU,Sumatera,Klaster 2: Transisi Menengah,62.37,66.46,43.53,22.93,33.41,11.95,21.46,6.39,7.47,1.08
+2021,RIAU,Sumatera,Klaster 2: Transisi Menengah,64.52,73.13,55.92,17.21,30.79,12.36,18.43,6.72,7.19,0.47
+2022,RIAU,Sumatera,Klaster 2: Transisi Menengah,65.02,74.48,66.41,8.07,26.71,13.16,13.55,6.49,7.07,0.58
+2023,RIAU,Sumatera,Klaster 2: Transisi Menengah,65.52,80.66,67.89,12.77,27.63,12.62,15.01,6.73,6.65,-0.08
+2024,RIAU,Sumatera,Klaster 2: Transisi Menengah,66.57,84.3,73.2,11.1,27.82,11.5,16.32,6.11,6.52,0.41
+2025,RIAU,Sumatera,Klaster 2: Transisi Menengah,66.32,84.3,73.2,11.1,27.82,11.5,16.32,5.61,6.76,1.15
+2015,JAMBI,Sumatera,Klaster 2: Transisi Menengah,53.34,34.58,13.58,21.0,34.27,11.41,22.86,12.11,7.82,-4.29
+2016,JAMBI,Sumatera,Klaster 2: Transisi Menengah,53.49,34.77,15.9,18.87,32.73,11.5,21.23,10.73,7.3,-3.43
+2017,JAMBI,Sumatera,Klaster 2: Transisi Menengah,55.26,40.37,20.39,19.98,33.0,11.59,21.41,10.53,6.66,-3.87
+2018,JAMBI,Sumatera,Klaster 2: Transisi Menengah,58.59,49.64,29.3,20.34,32.36,11.83,20.53,10.08,6.8,-3.28
+2019,JAMBI,Sumatera,Klaster 2: Transisi Menengah,60.23,57.3,35.63,21.67,29.66,11.43,18.23,9.75,6.44,-3.31
+2020,JAMBI,Sumatera,Klaster 2: Transisi Menengah,61.3,61.64,41.34,20.3,29.06,11.93,17.13,11.22,6.4,-4.82
+2021,JAMBI,Sumatera,Klaster 2: Transisi Menengah,62.38,70.08,49.22,20.86,31.32,11.56,19.76,10.5,6.28,-4.22
+2022,JAMBI,Sumatera,Klaster 2: Transisi Menengah,62.9,73.51,59.88,13.63,27.58,10.89,16.69,10.48,6.32,-4.16
+2023,JAMBI,Sumatera,Klaster 2: Transisi Menengah,64.29,75.59,64.42,11.17,28.26,12.36,15.9,10.19,6.28,-3.91
+2024,JAMBI,Sumatera,Klaster 2: Transisi Menengah,65.73,78.17,68.55,9.62,30.31,11.41,18.9,9.6,6.08,-3.52
+2025,JAMBI,Sumatera,Klaster 2: Transisi Menengah,65.95,78.17,68.55,9.62,30.31,11.41,18.9,9.25,5.7,-3.55
+2015,SUMATERA SELATAN,Sumatera,Klaster 2: Transisi Menengah,48.8,31.27,10.17,21.1,28.75,7.09,21.66,12.51,14.47,1.96
+2016,SUMATERA SELATAN,Sumatera,Klaster 2: Transisi Menengah,50.93,35.24,11.37,23.87,29.77,7.35,22.42,12.73,13.77,1.04
+2017,SUMATERA SELATAN,Sumatera,Klaster 2: Transisi Menengah,53.04,41.09,16.72,24.37,32.11,8.34,23.77,12.36,13.54,1.18
+2018,SUMATERA SELATAN,Sumatera,Klaster 2: Transisi Menengah,56.11,48.02,24.6,23.42,28.3,8.6,19.7,12.43,13.05,0.62
+2019,SUMATERA SELATAN,Sumatera,Klaster 2: Transisi Menengah,57.17,52.83,29.36,23.47,26.21,8.21,18.0,11.94,12.93,0.99
+2020,SUMATERA SELATAN,Sumatera,Klaster 2: Transisi Menengah,58.59,61.29,36.86,24.43,27.15,8.28,18.87,12.52,13.25,0.73
+2021,SUMATERA SELATAN,Sumatera,Klaster 2: Transisi Menengah,59.67,72.17,47.67,24.5,26.93,7.4,19.53,11.99,13.28,1.29
+2022,SUMATERA SELATAN,Sumatera,Klaster 2: Transisi Menengah,61.78,73.29,56.84,16.45,26.68,7.55,19.13,11.37,12.3,0.93
+2023,SUMATERA SELATAN,Sumatera,Klaster 2: Transisi Menengah,62.25,77.89,59.79,18.1,26.58,7.82,18.76,11.07,12.21,1.14
+2024,SUMATERA SELATAN,Sumatera,Klaster 2: Transisi Menengah,63.18,80.34,64.5,15.84,24.49,9.46,15.03,9.02,11.43,2.41
+2025,SUMATERA SELATAN,Sumatera,Klaster 2: Transisi Menengah,64.01,80.34,64.5,15.84,24.49,9.46,15.03,8.91,10.43,1.52
+2015,BENGKULU,Sumatera,Klaster 2: Transisi Menengah,56.18,39.81,10.93,28.88,44.34,9.91,34.43,18.15,16.71,-1.44
+2016,BENGKULU,Sumatera,Klaster 2: Transisi Menengah,54.71,42.79,11.84,30.95,40.49,10.03,30.46,16.16,17.43,1.27
+2017,BENGKULU,Sumatera,Klaster 2: Transisi Menengah,55.92,47.66,16.79,30.87,39.31,9.63,29.68,15.41,15.67,0.26
+2018,BENGKULU,Sumatera,Klaster 2: Transisi Menengah,58.73,50.55,23.95,26.6,39.05,10.97,28.08,14.94,15.64,0.7
+2019,BENGKULU,Sumatera,Klaster 2: Transisi Menengah,60.37,61.2,30.57,30.63,37.28,10.78,26.5,14.13,15.3,1.17
+2020,BENGKULU,Sumatera,Klaster 2: Transisi Menengah,61.68,65.78,35.14,30.64,39.66,10.69,28.97,15.06,15.42,0.36
+2021,BENGKULU,Sumatera,Klaster 2: Transisi Menengah,64.12,73.24,45.9,27.34,35.23,10.31,24.92,14.73,14.28,-0.45
+2022,BENGKULU,Sumatera,Klaster 2: Transisi Menengah,65.09,76.77,56.55,20.22,34.67,9.79,24.88,14.53,14.24,-0.29
+2023,BENGKULU,Sumatera,Klaster 2: Transisi Menengah,65.71,79.94,59.34,20.6,32.31,10.32,21.99,14.21,13.96,-0.25
+2024,BENGKULU,Sumatera,Klaster 2: Transisi Menengah,67.19,81.96,65.01,16.95,35.23,12.14,23.09,12.32,12.63,0.31
+2025,BENGKULU,Sumatera,Klaster 2: Transisi Menengah,67.97,81.96,65.01,16.95,35.23,12.14,23.09,13.23,11.19,-2.04
+2015,LAMPUNG,Sumatera,Klaster 2: Transisi Menengah,46.23,24.67,8.93,15.74,27.21,6.67,20.54,9.25,15.05,5.8
+2016,LAMPUNG,Sumatera,Klaster 2: Transisi Menengah,49.52,29.76,11.32,18.44,25.35,6.82,18.53,10.15,15.24,5.09
+2017,LAMPUNG,Sumatera,Klaster 2: Transisi Menengah,52.32,36.17,17.23,18.94,26.03,7.43,18.6,9.13,14.56,5.43
+2018,LAMPUNG,Sumatera,Klaster 2: Transisi Menengah,56.28,45.06,27.08,17.98,25.15,7.74,17.41,9.06,14.73,5.67
+2019,LAMPUNG,Sumatera,Klaster 2: Transisi Menengah,57.69,55.56,33.31,22.25,22.37,7.05,15.32,8.6,13.96,5.36
+2020,LAMPUNG,Sumatera,Klaster 2: Transisi Menengah,58.22,59.91,41.28,18.63,22.16,7.42,14.74,9.59,14.22,4.63
+2021,LAMPUNG,Sumatera,Klaster 2: Transisi Menengah,59.01,69.1,55.65,13.45,22.48,6.53,15.95,8.5,13.18,4.68
+2022,LAMPUNG,Sumatera,Klaster 2: Transisi Menengah,60.62,71.44,61.96,9.48,20.13,6.37,13.76,8.34,12.96,4.62
+2023,LAMPUNG,Sumatera,Klaster 2: Transisi Menengah,62.01,76.8,67.63,9.17,19.96,6.0,13.96,8.02,12.65,4.63
+2024,LAMPUNG,Sumatera,Klaster 2: Transisi Menengah,62.33,77.24,71.37,5.87,19.74,6.55,13.19,7.91,12.04,4.13
+2025,LAMPUNG,Sumatera,Klaster 2: Transisi Menengah,63.29,77.24,71.37,5.87,19.74,6.55,13.19,7.37,10.88,3.51
+2015,KEP. BANGKA BELITUNG,Sumatera,Klaster 2: Transisi Menengah,50.65,27.49,13.11,14.38,26.69,10.36,16.33,2.77,6.83,4.06
+2016,KEP. BANGKA BELITUNG,Sumatera,Klaster 2: Transisi Menengah,53.38,32.26,14.11,18.15,28.72,12.87,15.85,2.67,7.57,4.9
+2017,KEP. BANGKA BELITUNG,Sumatera,Klaster 2: Transisi Menengah,53.9,38.46,18.35,20.11,28.99,12.11,16.88,3.0,7.92,4.92
+2018,KEP. BANGKA BELITUNG,Sumatera,Klaster 2: Transisi Menengah,58.1,45.58,27.72,17.86,28.5,14.45,14.05,2.78,7.16,4.38
+2019,KEP. BANGKA BELITUNG,Sumatera,Klaster 2: Transisi Menengah,59.05,53.78,36.04,17.74,23.08,12.63,10.45,2.98,6.38,3.4
+2020,KEP. BANGKA BELITUNG,Sumatera,Klaster 2: Transisi Menengah,60.7,60.4,41.13,19.27,24.11,13.65,10.46,3.43,6.75,3.32
+2021,KEP. BANGKA BELITUNG,Sumatera,Klaster 2: Transisi Menengah,61.66,68.06,51.66,16.4,24.77,11.25,13.52,3.22,6.57,3.35
+2022,KEP. BANGKA BELITUNG,Sumatera,Klaster 2: Transisi Menengah,63.16,73.88,62.01,11.87,22.58,11.71,10.87,3.48,6.13,2.65
+2023,KEP. BANGKA BELITUNG,Sumatera,Klaster 2: Transisi Menengah,64.52,77.12,65.04,12.08,23.55,13.83,9.72,3.54,5.85,2.31
+2024,KEP. BANGKA BELITUNG,Sumatera,Klaster 2: Transisi Menengah,65.04,80.08,70.41,9.67,24.55,11.72,12.83,4.09,6.49,2.4
+2025,KEP. BANGKA BELITUNG,Sumatera,Klaster 2: Transisi Menengah,66.17,80.08,70.41,9.67,24.55,11.72,12.83,3.59,6.5,2.91
+2015,KEPULAUAN RIAU,Sumatera,Klaster 1: Pionir Digital & SDM Maju,63.68,41.75,13.18,28.57,31.33,14.01,17.32,5.0,9.75,4.75
+2016,KEPULAUAN RIAU,Sumatera,Klaster 1: Pionir Digital & SDM Maju,66.54,45.61,17.5,28.11,32.42,17.52,14.9,4.99,10.47,5.48
+2017,KEPULAUAN RIAU,Sumatera,Klaster 1: Pionir Digital & SDM Maju,67.35,52.89,22.79,30.1,30.32,14.21,16.11,5.39,10.49,5.1
+2018,KEPULAUAN RIAU,Sumatera,Klaster 1: Pionir Digital & SDM Maju,68.82,57.69,30.25,27.44,34.38,13.24,21.14,5.15,11.26,6.11
+2019,KEPULAUAN RIAU,Sumatera,Klaster 1: Pionir Digital & SDM Maju,70.4,68.06,38.42,29.64,32.32,12.06,20.26,5.26,10.67,5.41
+2020,KEPULAUAN RIAU,Sumatera,Klaster 1: Pionir Digital & SDM Maju,68.61,70.32,44.73,25.59,28.6,13.48,15.12,5.69,11.25,5.56
+2021,KEPULAUAN RIAU,Sumatera,Klaster 1: Pionir Digital & SDM Maju,71.16,83.39,52.35,31.04,32.65,11.82,20.83,5.37,10.45,5.08
+2022,KEPULAUAN RIAU,Sumatera,Klaster 1: Pionir Digital & SDM Maju,71.03,85.0,54.95,30.05,29.33,11.81,17.52,5.46,10.63,5.17
+2023,KEPULAUAN RIAU,Sumatera,Klaster 1: Pionir Digital & SDM Maju,72.65,89.85,63.07,26.78,34.29,9.1,25.19,5.05,10.69,5.64
+2024,KEPULAUAN RIAU,Sumatera,Klaster 1: Pionir Digital & SDM Maju,74.21,91.52,69.66,21.86,32.63,10.01,22.62,4.36,8.55,4.19
+2025,KEPULAUAN RIAU,Sumatera,Klaster 1: Pionir Digital & SDM Maju,74.25,91.52,69.66,21.86,32.63,10.01,22.62,3.85,8.7,4.85
+2015,DKI JAKARTA,Jawa,Klaster 1: Pionir Digital & SDM Maju,71.23,46.63,46.63,0.0,36.95,36.95,0.0,3.61,3.61,0.0
+2016,DKI JAKARTA,Jawa,Klaster 1: Pionir Digital & SDM Maju,71.42,50.14,50.14,0.0,35.66,35.66,0.0,3.75,3.75,0.0
+2017,DKI JAKARTA,Jawa,Klaster 1: Pionir Digital & SDM Maju,72.44,60.65,60.65,0.0,35.4,35.4,0.0,3.78,3.78,0.0
+2018,DKI JAKARTA,Jawa,Klaster 1: Pionir Digital & SDM Maju,71.74,65.89,65.89,0.0,32.24,32.24,0.0,3.55,3.55,0.0
+2019,DKI JAKARTA,Jawa,Klaster 1: Pionir Digital & SDM Maju,71.67,73.46,73.46,0.0,30.0,30.0,0.0,3.42,3.42,0.0
+2020,DKI JAKARTA,Jawa,Klaster 1: Pionir Digital & SDM Maju,73.52,77.61,77.61,0.0,34.19,34.19,0.0,4.69,4.69,0.0
+2021,DKI JAKARTA,Jawa,Klaster 1: Pionir Digital & SDM Maju,72.13,85.55,85.55,0.0,36.29,36.29,0.0,4.67,4.67,0.0
+2022,DKI JAKARTA,Jawa,Klaster 1: Pionir Digital & SDM Maju,75.21,84.65,84.65,0.0,36.83,36.83,0.0,4.61,4.61,0.0
+2023,DKI JAKARTA,Jawa,Klaster 1: Pionir Digital & SDM Maju,76.88,86.5,86.5,0.0,39.15,39.15,0.0,4.44,4.44,0.0
+2024,DKI JAKARTA,Jawa,Klaster 1: Pionir Digital & SDM Maju,77.72,87.84,87.84,0.0,39.33,39.33,0.0,4.14,4.14,0.0
+2025,DKI JAKARTA,Jawa,Klaster 1: Pionir Digital & SDM Maju,78.92,87.84,87.84,0.0,39.33,39.33,0.0,4.03,4.03,0.0
+2015,JAWA BARAT,Jawa,Klaster 2: Transisi Menengah,54.56,30.51,11.96,18.55,23.3,5.9,17.4,8.58,11.61,3.03
+2016,JAWA BARAT,Jawa,Klaster 2: Transisi Menengah,56.23,33.77,14.91,18.86,23.09,7.21,15.88,7.55,11.72,4.17
+2017,JAWA BARAT,Jawa,Klaster 2: Transisi Menengah,58.78,42.83,22.2,20.63,23.6,6.7,16.9,6.76,10.77,4.01
+2018,JAWA BARAT,Jawa,Klaster 2: Transisi Menengah,61.31,51.11,28.84,22.27,24.96,6.57,18.39,6.33,10.07,3.74
+2019,JAWA BARAT,Jawa,Klaster 2: Transisi Menengah,62.19,59.05,37.35,21.7,21.24,6.37,14.87,5.98,9.58,3.6
+2020,JAWA BARAT,Jawa,Klaster 2: Transisi Menengah,62.85,64.76,44.02,20.74,22.21,6.56,15.65,7.79,10.64,2.85
+2021,JAWA BARAT,Jawa,Klaster 2: Transisi Menengah,61.48,72.88,52.36,20.52,21.73,5.83,15.9,7.48,9.76,2.28
+2022,JAWA BARAT,Jawa,Klaster 2: Transisi Menengah,65.12,74.68,56.73,17.95,22.41,5.95,16.46,7.52,9.75,2.23
+2023,JAWA BARAT,Jawa,Klaster 2: Transisi Menengah,65.62,75.66,60.52,15.14,22.32,6.49,15.83,7.19,9.3,2.11
+2024,JAWA BARAT,Jawa,Klaster 2: Transisi Menengah,65.4,79.42,65.35,14.07,21.95,6.11,15.84,6.65,8.85,2.2
+2025,JAWA BARAT,Jawa,Klaster 2: Transisi Menengah,66.83,79.42,65.35,14.07,21.95,6.11,15.84,6.66,7.28,0.62
+2015,JAWA TENGAH,Jawa,Klaster 2: Transisi Menengah,54.75,26.87,14.4,12.47,23.06,8.83,14.23,11.5,14.86,3.36
+2016,JAWA TENGAH,Jawa,Klaster 2: Transisi Menengah,57.32,30.61,17.81,12.8,22.94,9.28,13.66,11.38,14.88,3.5
+2017,JAWA TENGAH,Jawa,Klaster 2: Transisi Menengah,58.61,38.03,23.64,14.39,22.77,8.98,13.79,10.55,13.92,3.37
+2018,JAWA TENGAH,Jawa,Klaster 2: Transisi Menengah,60.94,46.06,30.57,15.49,24.73,10.26,14.47,9.67,12.8,3.13
+2019,JAWA TENGAH,Jawa,Klaster 2: Transisi Menengah,62.25,54.61,40.52,14.09,22.99,9.83,13.16,8.99,12.26,3.27
+2020,JAWA TENGAH,Jawa,Klaster 2: Transisi Menengah,62.67,61.13,47.97,13.16,21.64,10.24,11.4,10.57,13.2,2.63
+2021,JAWA TENGAH,Jawa,Klaster 2: Transisi Menengah,60.72,67.95,56.04,11.91,20.74,8.87,11.87,10.16,12.44,2.28
+2022,JAWA TENGAH,Jawa,Klaster 2: Transisi Menengah,63.58,71.84,62.62,9.22,20.25,9.1,11.15,10.02,12.05,2.03
+2023,JAWA TENGAH,Jawa,Klaster 2: Transisi Menengah,63.5,73.91,65.61,8.3,19.1,8.41,10.69,9.78,11.87,2.09
+2024,JAWA TENGAH,Jawa,Klaster 2: Transisi Menengah,64.19,76.08,69.78,6.3,20.23,8.88,11.35,8.83,10.45,1.62
+2025,JAWA TENGAH,Jawa,Klaster 2: Transisi Menengah,65.3,76.08,69.78,6.3,20.23,8.88,11.35,8.99,9.87,0.88
+2015,DI YOGYAKARTA,Jawa,Klaster 1: Pionir Digital & SDM Maju,77.73,42.17,20.79,21.38,45.47,11.61,33.86,11.93,15.62,3.69
+2016,DI YOGYAKARTA,Jawa,Klaster 1: Pionir Digital & SDM Maju,77.63,46.47,22.76,23.71,41.91,15.96,25.95,11.68,16.27,4.59
+2017,DI YOGYAKARTA,Jawa,Klaster 1: Pionir Digital & SDM Maju,76.48,53.21,26.87,26.34,41.46,11.95,29.51,11.0,15.86,4.86
+2018,DI YOGYAKARTA,Jawa,Klaster 1: Pionir Digital & SDM Maju,77.78,62.78,35.79,26.99,42.8,13.2,29.6,10.73,14.71,3.98
+2019,DI YOGYAKARTA,Jawa,Klaster 1: Pionir Digital & SDM Maju,77.9,68.04,44.84,23.2,41.47,14.15,27.32,10.62,13.67,3.05
+2020,DI YOGYAKARTA,Jawa,Klaster 1: Pionir Digital & SDM Maju,77.02,74.28,53.61,20.67,41.96,14.43,27.53,12.17,14.57,2.4
+2021,DI YOGYAKARTA,Jawa,Klaster 1: Pionir Digital & SDM Maju,72.64,78.78,60.35,18.43,39.7,13.15,26.55,11.2,13.99,2.79
+2022,DI YOGYAKARTA,Jawa,Klaster 1: Pionir Digital & SDM Maju,75.01,79.37,63.71,15.66,36.25,14.9,21.35,10.64,14.0,3.36
+2023,DI YOGYAKARTA,Jawa,Klaster 1: Pionir Digital & SDM Maju,75.69,82.16,68.03,14.13,36.65,12.13,24.52,10.27,13.36,3.09
+2024,DI YOGYAKARTA,Jawa,Klaster 1: Pionir Digital & SDM Maju,76.32,83.98,68.24,15.74,37.6,11.9,25.7,10.11,11.31,1.2
+2025,DI YOGYAKARTA,Jawa,Klaster 1: Pionir Digital & SDM Maju,76.84,83.98,68.24,15.74,37.6,11.9,25.7,9.99,10.37,0.38
+2015,JAWA TIMUR,Jawa,Klaster 2: Transisi Menengah,55.66,29.14,12.67,16.47,26.99,9.14,17.85,8.41,15.84,7.43
+2016,JAWA TIMUR,Jawa,Klaster 2: Transisi Menengah,57.66,33.27,15.37,17.9,27.57,9.39,18.18,7.91,15.83,7.92
+2017,JAWA TIMUR,Jawa,Klaster 2: Transisi Menengah,58.55,40.21,21.79,18.42,26.63,8.94,17.69,7.13,15.58,8.45
+2018,JAWA TIMUR,Jawa,Klaster 2: Transisi Menengah,60.57,48.15,28.45,19.7,26.59,9.86,16.73,6.97,15.21,8.24
+2019,JAWA TIMUR,Jawa,Klaster 2: Transisi Menengah,62.5,56.04,36.86,19.18,26.0,9.48,16.52,6.77,14.16,7.39
+2020,JAWA TIMUR,Jawa,Klaster 2: Transisi Menengah,63.09,62.07,43.65,18.42,24.94,10.08,14.86,8.37,15.16,6.79
+2021,JAWA TIMUR,Jawa,Klaster 2: Transisi Menengah,61.19,67.14,49.93,17.21,22.97,8.55,14.42,7.99,13.79,5.8
+2022,JAWA TIMUR,Jawa,Klaster 2: Transisi Menengah,63.73,70.78,55.68,15.1,22.57,8.79,13.78,7.78,13.9,6.12
+2023,JAWA TIMUR,Jawa,Klaster 2: Transisi Menengah,63.81,72.67,57.89,14.78,22.1,8.4,13.7,7.5,13.98,6.48
+2024,JAWA TIMUR,Jawa,Klaster 2: Transisi Menengah,64.86,75.22,61.69,13.53,23.04,8.75,14.29,6.83,13.19,6.36
+2025,JAWA TIMUR,Jawa,Klaster 2: Transisi Menengah,66.14,75.22,61.69,13.53,23.04,8.75,14.29,6.93,12.55,5.62
+2015,BANTEN,Jawa,Klaster 2: Transisi Menengah,55.02,34.27,8.84,25.43,30.04,5.69,24.35,5.11,7.12,2.01
+2016,BANTEN,Jawa,Klaster 2: Transisi Menengah,56.34,38.64,11.17,27.47,30.04,5.47,24.57,4.49,7.32,2.83
+2017,BANTEN,Jawa,Klaster 2: Transisi Menengah,59.13,46.07,17.41,28.66,28.06,4.28,23.78,4.69,7.81,3.12
+2018,BANTEN,Jawa,Klaster 2: Transisi Menengah,62.39,56.33,27.09,29.24,28.63,5.6,23.03,4.24,7.67,3.43
+2019,BANTEN,Jawa,Klaster 2: Transisi Menengah,63.55,64.71,35.06,29.65,27.17,4.95,22.22,4.0,7.31,3.31
+2020,BANTEN,Jawa,Klaster 2: Transisi Menengah,63.25,66.95,37.48,29.47,24.75,5.74,19.01,5.85,8.57,2.72
+2021,BANTEN,Jawa,Klaster 2: Transisi Menengah,62.69,75.25,46.67,28.58,24.4,3.61,20.79,6.04,7.72,1.68
+2022,BANTEN,Jawa,Klaster 2: Transisi Menengah,65.45,76.44,48.01,28.43,24.95,3.87,21.08,5.89,7.29,1.4
+2023,BANTEN,Jawa,Klaster 2: Transisi Menengah,66.33,76.54,54.93,21.61,25.7,3.0,22.7,6.0,6.79,0.79
+2024,BANTEN,Jawa,Klaster 2: Transisi Menengah,67.89,79.82,56.77,23.05,24.97,4.05,20.92,5.57,6.2,0.63
+2025,BANTEN,Jawa,Klaster 2: Transisi Menengah,69.07,79.82,56.77,23.05,24.97,4.05,20.92,5.35,6.27,0.92
+2015,BALI,Bali & Nusa Tenggara,Klaster 1: Pionir Digital & SDM Maju,64.35,36.94,15.79,21.15,36.35,13.89,22.46,4.52,6.42,1.9
+2016,BALI,Bali & Nusa Tenggara,Klaster 1: Pionir Digital & SDM Maju,68.49,41.69,20.62,21.07,35.93,17.12,18.81,3.53,5.21,1.68
+2017,BALI,Bali & Nusa Tenggara,Klaster 1: Pionir Digital & SDM Maju,67.41,47.76,24.89,22.87,34.11,14.13,19.98,3.46,5.42,1.96
+2018,BALI,Bali & Nusa Tenggara,Klaster 1: Pionir Digital & SDM Maju,69.16,53.93,31.76,22.17,33.54,12.51,21.03,3.36,5.08,1.72
+2019,BALI,Bali & Nusa Tenggara,Klaster 1: Pionir Digital & SDM Maju,69.92,61.27,38.29,22.98,30.91,13.29,17.62,3.04,4.86,1.82
+2020,BALI,Bali & Nusa Tenggara,Klaster 1: Pionir Digital & SDM Maju,70.81,68.69,44.22,24.47,31.79,12.07,19.72,4.04,5.4,1.36
+2021,BALI,Bali & Nusa Tenggara,Klaster 1: Pionir Digital & SDM Maju,68.34,73.61,53.79,19.82,29.78,13.22,16.56,4.33,5.68,1.35
+2022,BALI,Bali & Nusa Tenggara,Klaster 1: Pionir Digital & SDM Maju,71.36,75.38,57.79,17.59,33.65,13.6,20.05,4.12,5.58,1.46
+2023,BALI,Bali & Nusa Tenggara,Klaster 1: Pionir Digital & SDM Maju,72.0,78.06,61.16,16.9,30.93,9.49,21.44,3.77,5.5,1.73
+2024,BALI,Bali & Nusa Tenggara,Klaster 1: Pionir Digital & SDM Maju,72.77,81.73,66.39,15.34,32.49,10.92,21.57,3.32,5.11,1.79
+2025,BALI,Bali & Nusa Tenggara,Klaster 1: Pionir Digital & SDM Maju,73.7,81.73,66.39,15.34,32.49,10.92,21.57,3.06,4.44,1.38
+2015,NUSA TENGGARA BARAT,Bali & Nusa Tenggara,Klaster 2: Transisi Menengah,46.85,20.96,8.72,12.24,19.97,7.32,12.65,18.4,15.18,-3.22
+2016,NUSA TENGGARA BARAT,Bali & Nusa Tenggara,Klaster 2: Transisi Menengah,49.35,24.41,12.54,11.87,21.03,7.76,13.27,17.55,14.82,-2.73
+2017,NUSA TENGGARA BARAT,Bali & Nusa Tenggara,Klaster 2: Transisi Menengah,49.4,29.49,17.08,12.41,18.79,7.27,11.52,16.23,14.06,-2.17
+2018,NUSA TENGGARA BARAT,Bali & Nusa Tenggara,Klaster 2: Transisi Menengah,53.79,35.87,21.71,14.16,20.21,8.09,12.12,15.66,13.69,-1.97
+2019,NUSA TENGGARA BARAT,Bali & Nusa Tenggara,Klaster 2: Transisi Menengah,57.45,48.32,30.55,17.77,18.46,7.56,10.9,14.85,12.97,-1.88
+2020,NUSA TENGGARA BARAT,Bali & Nusa Tenggara,Klaster 2: Transisi Menengah,57.72,52.46,36.57,15.89,17.92,7.41,10.51,15.05,13.42,-1.63
+2021,NUSA TENGGARA BARAT,Bali & Nusa Tenggara,Klaster 2: Transisi Menengah,59.59,61.28,44.68,16.6,16.3,7.38,8.92,14.54,13.12,-1.42
+2022,NUSA TENGGARA BARAT,Bali & Nusa Tenggara,Klaster 2: Transisi Menengah,59.99,65.01,53.84,11.17,15.4,6.77,8.63,13.98,13.66,-0.32
+2023,NUSA TENGGARA BARAT,Bali & Nusa Tenggara,Klaster 2: Transisi Menengah,60.32,69.01,57.03,11.98,14.79,7.07,7.72,13.76,13.95,0.19
+2024,NUSA TENGGARA BARAT,Bali & Nusa Tenggara,Klaster 2: Transisi Menengah,63.25,72.88,63.76,9.12,15.26,7.9,7.36,11.64,12.21,0.57
+2025,NUSA TENGGARA BARAT,Bali & Nusa Tenggara,Klaster 2: Transisi Menengah,64.08,72.88,63.76,9.12,15.26,7.9,7.36,11.7,11.02,-0.68
+2015,NUSA TENGGARA TIMUR,Bali & Nusa Tenggara,Klaster 3: Kritis Infrastruktur & Tertinggal,39.58,29.96,4.93,25.03,34.17,5.68,28.49,9.41,25.89,16.48
+2016,NUSA TENGGARA TIMUR,Bali & Nusa Tenggara,Klaster 3: Kritis Infrastruktur & Tertinggal,41.61,35.31,6.97,28.34,34.33,6.32,28.01,10.17,25.19,15.02
+2017,NUSA TENGGARA TIMUR,Bali & Nusa Tenggara,Klaster 3: Kritis Infrastruktur & Tertinggal,42.21,42.81,10.89,31.92,34.19,6.66,27.53,10.11,24.59,14.48
+2018,NUSA TENGGARA TIMUR,Bali & Nusa Tenggara,Klaster 3: Kritis Infrastruktur & Tertinggal,44.43,47.69,13.1,34.59,35.29,6.84,28.45,9.09,24.65,15.56
+2019,NUSA TENGGARA TIMUR,Bali & Nusa Tenggara,Klaster 3: Kritis Infrastruktur & Tertinggal,47.48,51.84,18.2,33.64,34.53,6.88,27.65,8.34,24.45,16.11
+2020,NUSA TENGGARA TIMUR,Bali & Nusa Tenggara,Klaster 3: Kritis Infrastruktur & Tertinggal,49.86,59.88,23.17,36.71,33.57,7.47,26.1,8.76,25.26,16.5
+2021,NUSA TENGGARA TIMUR,Bali & Nusa Tenggara,Klaster 3: Kritis Infrastruktur & Tertinggal,54.76,69.49,34.36,35.13,32.49,7.81,24.68,8.57,24.42,15.85
+2022,NUSA TENGGARA TIMUR,Bali & Nusa Tenggara,Klaster 3: Kritis Infrastruktur & Tertinggal,57.1,73.58,38.49,35.09,32.7,7.1,25.6,9.0,24.11,15.11
+2023,NUSA TENGGARA TIMUR,Bali & Nusa Tenggara,Klaster 3: Kritis Infrastruktur & Tertinggal,57.47,74.42,42.71,31.71,28.84,7.73,21.11,9.12,23.76,14.64
+2024,NUSA TENGGARA TIMUR,Bali & Nusa Tenggara,Klaster 3: Kritis Infrastruktur & Tertinggal,59.17,76.88,46.73,30.15,28.77,8.08,20.69,8.11,23.02,14.91
+2025,NUSA TENGGARA TIMUR,Bali & Nusa Tenggara,Klaster 3: Kritis Infrastruktur & Tertinggal,61.11,76.88,46.73,30.15,28.77,8.08,20.69,6.96,21.48,14.52
+2015,KALIMANTAN BARAT,Kalimantan,Klaster 2: Transisi Menengah,44.35,34.64,8.01,26.63,34.25,7.8,26.45,6.0,9.51,3.51
+2016,KALIMANTAN BARAT,Kalimantan,Klaster 2: Transisi Menengah,46.27,38.01,10.73,27.28,35.03,7.96,27.07,4.97,9.38,4.41
+2017,KALIMANTAN BARAT,Kalimantan,Klaster 2: Transisi Menengah,47.34,45.21,14.38,30.83,32.57,8.6,23.97,5.25,9.09,3.84
+2018,KALIMANTAN BARAT,Kalimantan,Klaster 2: Transisi Menengah,50.43,51.0,20.74,30.26,33.14,8.7,24.44,4.58,8.84,4.26
+2019,KALIMANTAN BARAT,Kalimantan,Klaster 2: Transisi Menengah,52.26,59.02,27.2,31.82,32.85,9.07,23.78,4.61,8.73,4.12
+2020,KALIMANTAN BARAT,Kalimantan,Klaster 2: Transisi Menengah,54.49,65.5,34.14,31.36,32.78,8.19,24.59,4.86,8.57,3.71
+2021,KALIMANTAN BARAT,Kalimantan,Klaster 2: Transisi Menengah,55.75,71.65,45.28,26.37,28.94,8.7,20.24,4.72,8.05,3.33
+2022,KALIMANTAN BARAT,Kalimantan,Klaster 2: Transisi Menengah,57.95,77.72,53.14,24.58,28.02,7.49,20.53,4.63,8.1,3.47
+2023,KALIMANTAN BARAT,Kalimantan,Klaster 2: Transisi Menengah,59.86,78.94,58.87,20.07,26.23,8.38,17.85,4.44,8.07,3.63
+2024,KALIMANTAN BARAT,Kalimantan,Klaster 2: Transisi Menengah,61.28,83.78,64.02,19.76,28.73,9.02,19.71,4.62,7.26,2.64
+2025,KALIMANTAN BARAT,Kalimantan,Klaster 2: Transisi Menengah,62.21,83.78,64.02,19.76,28.73,9.02,19.71,4.29,7.05,2.76
+2015,KALIMANTAN TENGAH,Kalimantan,Klaster 2: Transisi Menengah,50.41,33.75,12.58,21.17,35.71,11.47,24.24,5.68,6.02,0.34
+2016,KALIMANTAN TENGAH,Kalimantan,Klaster 2: Transisi Menengah,52.67,39.92,14.22,25.7,41.16,11.48,29.68,4.49,5.83,1.34
+2017,KALIMANTAN TENGAH,Kalimantan,Klaster 2: Transisi Menengah,53.58,46.07,19.95,26.12,37.86,12.31,25.55,5.01,5.41,0.4
+2018,KALIMANTAN TENGAH,Kalimantan,Klaster 2: Transisi Menengah,56.34,49.67,27.67,22.0,39.26,14.41,24.85,4.56,5.45,0.89
+2019,KALIMANTAN TENGAH,Kalimantan,Klaster 2: Transisi Menengah,59.41,61.21,36.95,24.26,35.44,12.58,22.86,4.28,5.17,0.89
+2020,KALIMANTAN TENGAH,Kalimantan,Klaster 2: Transisi Menengah,59.59,66.22,41.04,25.18,33.66,11.46,22.2,4.92,5.5,0.58
+2021,KALIMANTAN TENGAH,Kalimantan,Klaster 2: Transisi Menengah,59.93,72.55,51.06,21.49,30.9,10.68,20.22,5.08,5.23,0.15
+2022,KALIMANTAN TENGAH,Kalimantan,Klaster 2: Transisi Menengah,60.62,77.3,57.58,19.72,27.82,8.92,18.9,5.09,5.32,0.23
+2023,KALIMANTAN TENGAH,Kalimantan,Klaster 2: Transisi Menengah,62.41,81.08,64.0,17.08,30.25,10.51,19.74,4.78,5.35,0.57
+2024,KALIMANTAN TENGAH,Kalimantan,Klaster 2: Transisi Menengah,64.51,84.29,68.19,16.1,30.6,10.81,19.79,5.22,5.29,0.07
+2025,KALIMANTAN TENGAH,Kalimantan,Klaster 2: Transisi Menengah,66.01,84.29,68.19,16.1,30.6,10.81,19.79,4.84,5.02,0.18
+2015,KALIMANTAN SELATAN,Kalimantan,Klaster 2: Transisi Menengah,55.65,34.93,14.83,20.1,35.04,11.73,23.31,4.27,5.06,0.79
+2016,KALIMANTAN SELATAN,Kalimantan,Klaster 2: Transisi Menengah,57.25,38.77,18.15,20.62,34.7,12.23,22.47,3.43,5.37,1.94
+2017,KALIMANTAN SELATAN,Kalimantan,Klaster 2: Transisi Menengah,56.88,44.42,21.02,23.4,32.62,11.8,20.82,3.59,5.6,2.01
+2018,KALIMANTAN SELATAN,Kalimantan,Klaster 2: Transisi Menengah,60.77,53.46,29.92,23.54,34.85,12.48,22.37,3.6,5.56,1.96
+2019,KALIMANTAN SELATAN,Kalimantan,Klaster 2: Transisi Menengah,62.75,63.01,39.04,23.97,29.98,11.81,18.17,3.47,5.36,1.89
+2020,KALIMANTAN SELATAN,Kalimantan,Klaster 2: Transisi Menengah,62.64,67.19,44.41,22.78,29.43,11.4,18.03,3.83,5.76,1.93
+2021,KALIMANTAN SELATAN,Kalimantan,Klaster 2: Transisi Menengah,62.21,76.2,56.47,19.73,29.3,10.37,18.93,3.81,5.28,1.47
+2022,KALIMANTAN SELATAN,Kalimantan,Klaster 2: Transisi Menengah,64.0,77.36,63.32,14.04,26.52,10.16,16.36,4.03,5.17,1.14
+2023,KALIMANTAN SELATAN,Kalimantan,Klaster 2: Transisi Menengah,64.7,78.81,65.56,13.25,26.75,11.57,15.18,3.84,4.72,0.88
+2024,KALIMANTAN SELATAN,Kalimantan,Klaster 2: Transisi Menengah,65.02,80.63,68.96,11.67,26.43,10.68,15.75,3.59,4.46,0.87
+2025,KALIMANTAN SELATAN,Kalimantan,Klaster 2: Transisi Menengah,65.68,80.63,68.96,11.67,26.43,10.68,15.75,2.91,4.58,1.67
+2015,KALIMANTAN TIMUR,Kalimantan,Klaster 1: Pionir Digital & SDM Maju,65.66,38.57,19.75,18.82,42.48,18.31,24.17,3.73,10.13,6.4
+2016,KALIMANTAN TIMUR,Kalimantan,Klaster 1: Pionir Digital & SDM Maju,68.5,46.87,22.05,24.82,44.11,17.76,26.35,3.86,10.15,6.29
+2017,KALIMANTAN TIMUR,Kalimantan,Klaster 1: Pionir Digital & SDM Maju,66.5,48.97,28.73,20.24,40.59,17.84,22.75,4.27,9.74,5.47
+2018,KALIMANTAN TIMUR,Kalimantan,Klaster 1: Pionir Digital & SDM Maju,68.41,57.39,35.82,21.57,40.65,18.14,22.51,4.36,9.65,5.29
+2019,KALIMANTAN TIMUR,Kalimantan,Klaster 1: Pionir Digital & SDM Maju,69.7,64.54,47.81,16.73,37.28,19.46,17.82,4.29,9.26,4.97
+2020,KALIMANTAN TIMUR,Kalimantan,Klaster 1: Pionir Digital & SDM Maju,68.42,72.52,53.24,19.28,35.11,14.56,20.55,5.1,9.98,4.88
+2021,KALIMANTAN TIMUR,Kalimantan,Klaster 1: Pionir Digital & SDM Maju,69.03,79.44,63.51,15.93,36.44,18.26,18.18,4.74,9.63,4.89
+2022,KALIMANTAN TIMUR,Kalimantan,Klaster 1: Pionir Digital & SDM Maju,72.05,84.57,72.37,12.2,35.44,14.01,21.43,4.97,9.71,4.74
+2023,KALIMANTAN TIMUR,Kalimantan,Klaster 1: Pionir Digital & SDM Maju,72.75,84.44,71.55,12.89,35.13,17.14,17.99,4.68,9.28,4.6
+2024,KALIMANTAN TIMUR,Kalimantan,Klaster 1: Pionir Digital & SDM Maju,73.52,87.33,77.91,9.42,36.31,17.73,18.58,4.41,8.0,3.59
+2025,KALIMANTAN TIMUR,Kalimantan,Klaster 1: Pionir Digital & SDM Maju,73.64,87.33,77.91,9.42,36.31,17.73,18.58,4.31,7.24,2.93
+2015,KALIMANTAN UTARA,Kalimantan,Klaster 2: Transisi Menengah,58.4,31.83,15.11,16.72,37.29,21.13,16.16,3.68,9.67,5.99
+2016,KALIMANTAN UTARA,Kalimantan,Klaster 2: Transisi Menengah,61.22,38.5,20.32,18.18,39.65,21.0,18.65,4.5,10.29,5.79
+2017,KALIMANTAN UTARA,Kalimantan,Klaster 2: Transisi Menengah,62.38,43.72,26.55,17.17,35.43,20.35,15.08,5.39,9.14,3.75
+2018,KALIMANTAN UTARA,Kalimantan,Klaster 2: Transisi Menengah,65.63,53.93,37.15,16.78,35.04,25.3,9.74,5.16,9.48,4.32
+2019,KALIMANTAN UTARA,Kalimantan,Klaster 2: Transisi Menengah,66.61,63.65,39.69,23.96,34.21,20.3,13.91,4.86,9.0,4.14
+2020,KALIMANTAN UTARA,Kalimantan,Klaster 2: Transisi Menengah,65.21,68.06,48.89,19.17,30.57,20.64,9.93,5.74,10.07,4.33
+2021,KALIMANTAN UTARA,Kalimantan,Klaster 2: Transisi Menengah,64.85,78.68,53.94,24.74,30.56,14.17,16.39,5.32,9.31,3.99
+2022,KALIMANTAN UTARA,Kalimantan,Klaster 2: Transisi Menengah,68.64,83.64,64.15,19.49,35.12,16.15,18.97,5.58,9.15,3.57
+2023,KALIMANTAN UTARA,Kalimantan,Klaster 2: Transisi Menengah,68.93,82.05,68.02,14.03,33.09,16.67,16.42,5.18,8.74,3.56
+2024,KALIMANTAN UTARA,Kalimantan,Klaster 2: Transisi Menengah,68.26,81.92,69.24,12.68,29.59,16.71,12.88,5.07,5.96,0.89
+2025,KALIMANTAN UTARA,Kalimantan,Klaster 2: Transisi Menengah,69.76,81.92,69.24,12.68,29.59,16.71,12.88,5.86,4.72,-1.14
+2015,SULAWESI UTARA,Sulawesi,Klaster 2: Transisi Menengah,57.21,33.36,15.26,18.1,32.19,12.96,19.23,5.26,12.1,6.84
+2016,SULAWESI UTARA,Sulawesi,Klaster 2: Transisi Menengah,58.77,40.1,19.34,20.76,31.0,13.47,17.53,5.22,10.82,5.6
+2017,SULAWESI UTARA,Sulawesi,Klaster 2: Transisi Menengah,60.84,46.8,25.15,21.65,30.52,12.5,18.02,5.03,10.59,5.56
+2018,SULAWESI UTARA,Sulawesi,Klaster 2: Transisi Menengah,62.14,50.98,30.09,20.89,31.61,12.33,19.28,4.82,10.57,5.75
+2019,SULAWESI UTARA,Sulawesi,Klaster 2: Transisi Menengah,63.6,55.56,37.06,18.5,26.96,13.17,13.79,4.95,10.3,5.35
+2020,SULAWESI UTARA,Sulawesi,Klaster 2: Transisi Menengah,64.13,61.38,41.3,20.08,25.73,12.2,13.53,5.31,10.64,5.33
+2021,SULAWESI UTARA,Sulawesi,Klaster 2: Transisi Menengah,63.95,67.98,49.99,17.99,25.94,12.91,13.03,5.09,10.07,4.98
+2022,SULAWESI UTARA,Sulawesi,Klaster 2: Transisi Menengah,65.5,69.2,53.55,15.65,22.38,10.61,11.77,5.04,10.16,5.12
+2023,SULAWESI UTARA,Sulawesi,Klaster 2: Transisi Menengah,66.24,71.91,56.13,15.78,22.68,10.35,12.33,4.91,10.38,5.47
+2024,SULAWESI UTARA,Sulawesi,Klaster 2: Transisi Menengah,66.92,75.08,60.13,14.95,23.59,10.38,13.21,4.07,10.14,6.07
+2025,SULAWESI UTARA,Sulawesi,Klaster 2: Transisi Menengah,66.74,75.08,60.13,14.95,23.59,10.38,13.21,3.95,10.11,6.16
+2015,SULAWESI TENGAH,Sulawesi,Klaster 2: Transisi Menengah,49.33,34.67,9.53,25.14,40.25,9.49,30.76,11.06,15.07,4.01
+2016,SULAWESI TENGAH,Sulawesi,Klaster 2: Transisi Menengah,51.33,36.07,11.52,24.55,37.94,9.63,28.31,10.07,15.48,5.41
+2017,SULAWESI TENGAH,Sulawesi,Klaster 2: Transisi Menengah,54.1,48.32,16.61,31.71,39.63,11.13,28.5,10.39,15.59,5.2
+2018,SULAWESI TENGAH,Sulawesi,Klaster 2: Transisi Menengah,55.24,50.09,20.72,29.37,35.95,10.63,25.32,9.5,15.41,5.91
+2019,SULAWESI TENGAH,Sulawesi,Klaster 2: Transisi Menengah,57.46,55.92,26.74,29.18,37.07,10.46,26.61,8.9,15.01,6.11
+2020,SULAWESI TENGAH,Sulawesi,Klaster 2: Transisi Menengah,59.04,65.88,32.95,32.93,34.58,10.23,24.35,9.21,14.76,5.55
+2021,SULAWESI TENGAH,Sulawesi,Klaster 2: Transisi Menengah,60.46,67.25,42.43,24.82,30.67,10.11,20.56,8.82,13.71,4.89
+2022,SULAWESI TENGAH,Sulawesi,Klaster 2: Transisi Menengah,61.41,67.96,48.4,19.56,27.25,8.23,19.02,9.13,13.79,4.66
+2023,SULAWESI TENGAH,Sulawesi,Klaster 2: Transisi Menengah,62.62,73.81,50.68,23.13,28.81,9.17,19.64,8.9,14.09,5.19
+2024,SULAWESI TENGAH,Sulawesi,Klaster 2: Transisi Menengah,63.81,75.99,55.7,20.29,29.76,9.52,20.24,7.34,12.9,5.56
+2025,SULAWESI TENGAH,Sulawesi,Klaster 2: Transisi Menengah,65.39,75.99,55.7,20.29,29.76,9.52,20.24,6.4,12.66,6.26
+2015,SULAWESI SELATAN,Sulawesi,Klaster 2: Transisi Menengah,56.95,36.48,12.35,24.13,40.89,13.12,27.77,4.93,13.22,8.29
+2016,SULAWESI SELATAN,Sulawesi,Klaster 2: Transisi Menengah,57.95,39.52,14.72,24.8,39.78,13.69,26.09,4.47,12.3,7.83
+2017,SULAWESI SELATAN,Sulawesi,Klaster 2: Transisi Menengah,59.89,46.21,19.97,26.24,40.49,13.51,26.98,4.76,12.65,7.89
+2018,SULAWESI SELATAN,Sulawesi,Klaster 2: Transisi Menengah,62.34,51.08,27.07,24.01,36.36,14.53,21.83,4.48,12.15,7.67
+2019,SULAWESI SELATAN,Sulawesi,Klaster 2: Transisi Menengah,63.89,57.76,33.28,24.48,33.82,14.74,19.08,4.22,11.9,7.68
+2020,SULAWESI SELATAN,Sulawesi,Klaster 2: Transisi Menengah,65.06,62.89,39.39,23.5,33.28,13.62,19.66,4.92,12.25,7.33
+2021,SULAWESI SELATAN,Sulawesi,Klaster 2: Transisi Menengah,64.02,71.49,50.08,21.41,30.88,13.64,17.24,4.89,11.55,6.66
+2022,SULAWESI SELATAN,Sulawesi,Klaster 2: Transisi Menengah,66.26,74.27,55.35,18.92,28.88,13.43,15.45,4.98,11.81,6.83
+2023,SULAWESI SELATAN,Sulawesi,Klaster 2: Transisi Menengah,66.72,76.57,58.57,18.0,29.28,12.99,16.29,5.01,11.91,6.9
+2024,SULAWESI SELATAN,Sulawesi,Klaster 2: Transisi Menengah,67.92,78.63,62.43,16.2,31.61,13.71,17.9,5.21,10.11,4.9
+2025,SULAWESI SELATAN,Sulawesi,Klaster 2: Transisi Menengah,69.34,78.63,62.43,16.2,31.61,13.71,17.9,5.17,9.56,4.39
+2015,SULAWESI TENGGARA,Sulawesi,Klaster 2: Transisi Menengah,53.05,33.66,10.23,23.43,41.46,10.79,30.67,7.84,16.12,8.28
+2016,SULAWESI TENGGARA,Sulawesi,Klaster 2: Transisi Menengah,56.62,39.36,12.95,26.41,46.41,12.43,33.98,6.87,15.31,8.44
+2017,SULAWESI TENGGARA,Sulawesi,Klaster 2: Transisi Menengah,56.55,40.52,19.36,21.16,36.81,12.07,24.74,7.14,14.74,7.6
+2018,SULAWESI TENGGARA,Sulawesi,Klaster 2: Transisi Menengah,60.01,47.67,24.25,23.42,34.27,11.26,23.01,6.87,14.07,7.2
+2019,SULAWESI TENGGARA,Sulawesi,Klaster 2: Transisi Menengah,63.51,57.65,31.72,25.93,39.94,11.42,28.52,6.81,13.77,6.96
+2020,SULAWESI TENGGARA,Sulawesi,Klaster 2: Transisi Menengah,62.8,62.42,39.1,23.32,34.55,12.72,21.83,7.62,13.93,6.31
+2021,SULAWESI TENGGARA,Sulawesi,Klaster 2: Transisi Menengah,63.69,70.09,49.96,20.13,30.84,12.59,18.25,7.14,14.34,7.2
+2022,SULAWESI TENGGARA,Sulawesi,Klaster 2: Transisi Menengah,64.34,71.91,56.82,15.09,30.03,10.85,19.18,7.22,13.6,6.38
+2023,SULAWESI TENGGARA,Sulawesi,Klaster 2: Transisi Menengah,65.49,75.96,59.47,16.49,30.48,12.54,17.94,7.4,13.94,6.54
+2024,SULAWESI TENGGARA,Sulawesi,Klaster 2: Transisi Menengah,66.9,78.79,64.96,13.83,31.14,12.35,18.79,6.78,13.07,6.29
+2025,SULAWESI TENGGARA,Sulawesi,Klaster 2: Transisi Menengah,66.79,78.79,64.96,13.83,31.14,12.35,18.79,6.65,12.66,6.01
+2015,GORONTALO,Sulawesi,Klaster 2: Transisi Menengah,50.01,30.93,11.27,19.66,29.89,9.74,20.15,6.84,24.17,17.33
+2016,GORONTALO,Sulawesi,Klaster 2: Transisi Menengah,53.32,33.07,14.96,18.11,31.54,9.65,21.89,5.78,24.3,18.52
+2017,GORONTALO,Sulawesi,Klaster 2: Transisi Menengah,53.99,40.15,19.91,20.24,26.52,10.32,16.2,4.9,24.29,19.39
+2018,GORONTALO,Sulawesi,Klaster 2: Transisi Menengah,58.0,45.33,27.81,17.52,28.74,12.09,16.65,4.45,23.86,19.41
+2019,GORONTALO,Sulawesi,Klaster 2: Transisi Menengah,58.84,51.73,34.45,17.28,28.11,10.83,17.28,3.99,23.57,19.58
+2020,GORONTALO,Sulawesi,Klaster 2: Transisi Menengah,58.36,56.96,39.55,17.41,26.57,10.66,15.91,4.18,24.32,20.14
+2021,GORONTALO,Sulawesi,Klaster 2: Transisi Menengah,59.77,66.0,48.26,17.74,28.28,8.99,19.29,4.06,24.38,20.32
+2022,GORONTALO,Sulawesi,Klaster 2: Transisi Menengah,62.04,68.45,54.17,14.28,23.82,7.91,15.91,4.49,24.52,20.03
+2023,GORONTALO,Sulawesi,Klaster 2: Transisi Menengah,64.36,72.36,56.82,15.54,27.29,9.88,17.41,4.47,23.73,19.26
+2024,GORONTALO,Sulawesi,Klaster 2: Transisi Menengah,63.54,74.03,59.04,14.99,26.43,9.21,17.22,4.99,21.62,16.63
+2025,GORONTALO,Sulawesi,Klaster 2: Transisi Menengah,65.1,74.03,59.04,14.99,26.43,9.21,17.22,4.46,19.86,15.4
+2015,SULAWESI BARAT,Sulawesi,Klaster 2: Transisi Menengah,46.61,24.96,8.97,15.99,30.99,10.88,20.11,8.69,12.7,4.01
+2016,SULAWESI BARAT,Sulawesi,Klaster 2: Transisi Menengah,47.59,29.76,11.69,18.07,33.49,11.84,21.65,8.43,12.0,3.57
+2017,SULAWESI BARAT,Sulawesi,Klaster 2: Transisi Menengah,50.04,32.87,16.01,16.86,33.42,13.31,20.11,9.5,11.7,2.2
+2018,SULAWESI BARAT,Sulawesi,Klaster 2: Transisi Menengah,51.63,41.53,21.29,20.24,30.15,13.36,16.79,9.8,11.66,1.86
+2019,SULAWESI BARAT,Sulawesi,Klaster 2: Transisi Menengah,54.28,41.76,27.97,13.79,29.0,13.19,15.81,9.41,11.43,2.02
+2020,SULAWESI BARAT,Sulawesi,Klaster 2: Transisi Menengah,54.57,50.41,34.55,15.86,24.56,11.01,13.55,9.98,11.89,1.91
+2021,SULAWESI BARAT,Sulawesi,Klaster 2: Transisi Menengah,56.71,61.37,45.5,15.87,24.88,11.84,13.04,9.72,12.39,2.67
+2022,SULAWESI BARAT,Sulawesi,Klaster 2: Transisi Menengah,60.4,67.5,53.13,14.37,29.02,9.85,19.17,9.33,12.58,3.25
+2023,SULAWESI BARAT,Sulawesi,Klaster 2: Transisi Menengah,62.33,71.58,56.92,14.66,24.93,9.38,15.55,9.08,12.1,3.02
+2024,SULAWESI BARAT,Sulawesi,Klaster 2: Transisi Menengah,62.39,77.28,63.9,13.38,28.37,10.48,17.89,8.33,11.32,2.99
+2025,SULAWESI BARAT,Sulawesi,Klaster 2: Transisi Menengah,62.71,77.28,63.9,13.38,28.37,10.48,17.89,7.68,10.84,3.16
+2015,MALUKU,Maluku & Papua,Klaster 2: Transisi Menengah,52.32,31.13,7.29,23.84,37.31,8.06,29.25,7.83,26.7,18.87
+2016,MALUKU,Maluku & Papua,Klaster 2: Transisi Menengah,52.32,36.26,9.8,26.46,32.96,8.99,23.97,7.86,26.88,19.02
+2017,MALUKU,Maluku & Papua,Klaster 2: Transisi Menengah,52.56,41.35,12.58,28.77,31.62,9.02,22.6,6.58,26.6,20.02
+2018,MALUKU,Maluku & Papua,Klaster 2: Transisi Menengah,54.54,47.93,16.47,31.46,37.07,8.75,28.32,6.15,26.61,20.46
+2019,MALUKU,Maluku & Papua,Klaster 2: Transisi Menengah,55.31,52.12,19.51,32.61,30.54,8.34,22.2,6.09,26.63,20.54
+2020,MALUKU,Maluku & Papua,Klaster 2: Transisi Menengah,58.63,59.37,23.61,35.76,36.39,7.98,28.41,6.36,27.06,20.7
+2021,MALUKU,Maluku & Papua,Klaster 2: Transisi Menengah,60.84,69.22,34.16,35.06,34.86,8.65,26.21,6.13,24.34,18.21
+2022,MALUKU,Maluku & Papua,Klaster 2: Transisi Menengah,62.12,71.99,44.72,27.27,29.48,9.02,20.46,5.9,24.54,18.64
+2023,MALUKU,Maluku & Papua,Klaster 2: Transisi Menengah,63.24,74.92,46.04,28.88,30.42,8.35,22.07,5.49,24.64,19.15
+2024,MALUKU,Maluku & Papua,Klaster 2: Transisi Menengah,63.68,74.74,48.44,26.3,28.36,9.06,19.3,4.59,25.08,20.49
+2025,MALUKU,Maluku & Papua,Klaster 2: Transisi Menengah,65.66,74.74,48.44,26.3,28.36,9.06,19.3,4.8,24.01,19.21
+2015,MALUKU UTARA,Maluku & Papua,Klaster 2: Transisi Menengah,44.95,26.6,5.32,21.28,37.12,9.61,27.51,2.61,7.57,4.96
+2016,MALUKU UTARA,Maluku & Papua,Klaster 2: Transisi Menengah,48.16,36.37,5.78,30.59,38.1,9.24,28.86,3.76,7.43,3.67
+2017,MALUKU UTARA,Maluku & Papua,Klaster 2: Transisi Menengah,46.01,40.61,10.44,30.17,38.03,11.68,26.35,3.7,7.55,3.85
+2018,MALUKU UTARA,Maluku & Papua,Klaster 2: Transisi Menengah,52.37,51.0,15.6,35.4,43.11,11.86,31.25,4.21,7.58,3.37
+2019,MALUKU UTARA,Maluku & Papua,Klaster 2: Transisi Menengah,53.48,55.41,18.4,37.01,39.27,9.41,29.86,4.24,7.99,3.75
+2020,MALUKU UTARA,Maluku & Papua,Klaster 2: Transisi Menengah,55.99,61.81,25.21,36.6,38.11,9.96,28.15,5.03,7.74,2.71
+2021,MALUKU UTARA,Maluku & Papua,Klaster 2: Transisi Menengah,57.34,68.86,32.12,36.74,34.28,9.36,24.92,4.83,7.0,2.17
+2022,MALUKU UTARA,Maluku & Papua,Klaster 2: Transisi Menengah,58.09,71.15,42.3,28.85,26.88,8.09,18.79,6.17,6.45,0.28
+2023,MALUKU UTARA,Maluku & Papua,Klaster 2: Transisi Menengah,60.16,74.8,44.71,30.09,30.48,9.67,20.81,6.23,6.55,0.32
+2024,MALUKU UTARA,Maluku & Papua,Klaster 2: Transisi Menengah,62.67,80.1,50.46,29.64,34.88,9.23,25.65,6.27,5.93,-0.34
+2025,MALUKU UTARA,Maluku & Papua,Klaster 2: Transisi Menengah,63.47,80.1,50.46,29.64,34.88,9.23,25.65,5.71,5.54,-0.17
+2015,PAPUA BARAT,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,48.89,29.32,10.62,18.7,35.37,13.7,21.67,5.68,37.94,32.26
+2016,PAPUA BARAT,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,48.91,36.27,10.19,26.08,32.03,14.06,17.97,5.69,37.33,31.64
+2017,PAPUA BARAT,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,50.63,39.74,19.53,20.21,33.42,16.02,17.4,5.16,35.12,29.96
+2018,PAPUA BARAT,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,55.34,50.1,26.99,23.11,34.29,21.02,13.27,5.57,34.29,28.72
+2019,PAPUA BARAT,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,55.44,58.25,32.64,25.61,30.73,19.06,11.67,5.47,33.2,27.73
+2020,PAPUA BARAT,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,56.27,65.61,38.92,26.69,31.01,18.39,12.62,6.31,33.2,26.89
+2021,PAPUA BARAT,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,56.32,73.31,40.43,32.88,33.58,12.87,20.71,6.44,33.5,27.06
+2022,PAPUA BARAT,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,57.88,74.59,49.77,24.82,30.89,12.19,18.7,7.64,32.12,24.48
+2023,PAPUA BARAT,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,58.06,74.29,49.82,24.47,30.41,10.52,19.89,8.23,29.2,20.97
+2024,PAPUA BARAT,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,58.41,79.14,55.75,23.39,34.26,11.53,22.73,9.5,26.34,16.84
+2025,PAPUA BARAT,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,59.35,79.14,55.75,23.39,34.26,11.53,22.73,9.6,24.32,14.72
+2015,PAPUA BARAT DAYA,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,58.8,74.29,49.82,24.47,30.41,10.52,19.89,8.03,25.9,17.87
+2016,PAPUA BARAT DAYA,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,58.8,74.29,49.82,24.47,30.41,10.52,19.89,8.03,25.9,17.87
+2017,PAPUA BARAT DAYA,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,58.8,74.29,49.82,24.47,30.41,10.52,19.89,8.03,25.9,17.87
+2018,PAPUA BARAT DAYA,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,58.8,74.29,49.82,24.47,30.41,10.52,19.89,8.03,25.9,17.87
+2019,PAPUA BARAT DAYA,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,58.8,74.29,49.82,24.47,30.41,10.52,19.89,8.03,25.9,17.87
+2020,PAPUA BARAT DAYA,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,58.8,74.29,49.82,24.47,30.41,10.52,19.89,8.03,25.9,17.87
+2021,PAPUA BARAT DAYA,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,58.8,74.29,49.82,24.47,30.41,10.52,19.89,8.03,25.9,17.87
+2022,PAPUA BARAT DAYA,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,58.8,74.29,49.82,24.47,30.41,10.52,19.89,8.03,25.9,17.87
+2023,PAPUA BARAT DAYA,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,58.8,74.29,49.82,24.47,30.41,10.52,19.89,8.03,25.9,17.87
+2024,PAPUA BARAT DAYA,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,59.13,77.98,53.4,24.58,27.6,10.68,16.92,8.03,25.9,17.87
+2025,PAPUA BARAT DAYA,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,59.18,77.98,53.4,24.58,27.6,10.68,16.92,7.27,30.77,23.5
+2015,PAPUA,Maluku & Papua,Klaster 2: Transisi Menengah,33.57,27.28,2.51,24.77,34.35,4.03,30.32,3.61,37.34,33.73
+2016,PAPUA,Maluku & Papua,Klaster 2: Transisi Menengah,34.25,34.73,3.44,31.29,36.17,3.68,32.49,4.21,37.07,32.86
+2017,PAPUA,Maluku & Papua,Klaster 2: Transisi Menengah,35.21,41.81,7.29,34.52,33.52,5.6,27.92,4.55,36.56,32.01
+2018,PAPUA,Maluku & Papua,Klaster 2: Transisi Menengah,36.09,47.72,8.83,38.89,33.99,5.57,28.42,4.01,36.65,32.64
+2019,PAPUA,Maluku & Papua,Klaster 2: Transisi Menengah,34.91,55.1,8.53,46.57,30.74,4.38,26.36,4.53,35.36,30.83
+2020,PAPUA,Maluku & Papua,Klaster 2: Transisi Menengah,36.87,60.64,11.45,49.19,28.25,4.69,23.56,4.59,35.69,31.1
+2021,PAPUA,Maluku & Papua,Klaster 2: Transisi Menengah,34.17,66.87,10.27,56.6,28.17,2.52,25.65,4.94,36.5,31.56
+2022,PAPUA,Maluku & Papua,Klaster 2: Transisi Menengah,35.18,66.43,10.69,55.74,28.66,2.42,26.24,5.29,35.68,30.39
+2023,PAPUA,Maluku & Papua,Klaster 2: Transisi Menengah,36.79,72.07,12.74,59.33,27.93,2.33,25.6,5.68,34.49,28.81
+2024,PAPUA,Maluku & Papua,Klaster 2: Transisi Menengah,61.84,77.56,39.32,38.24,35.64,7.84,27.8,5.93,36.57,30.64
+2025,PAPUA,Maluku & Papua,Klaster 2: Transisi Menengah,62.01,77.56,39.32,38.24,35.64,7.84,27.8,5.85,38.0,32.15
+2015,PAPUA SELATAN,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,44.86,72.07,12.74,59.33,27.93,2.33,25.6,3.65,28.47,24.82
+2016,PAPUA SELATAN,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,44.86,72.07,12.74,59.33,27.93,2.33,25.6,3.65,28.47,24.82
+2017,PAPUA SELATAN,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,44.86,72.07,12.74,59.33,27.93,2.33,25.6,3.65,28.47,24.82
+2018,PAPUA SELATAN,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,44.86,72.07,12.74,59.33,27.93,2.33,25.6,3.65,28.47,24.82
+2019,PAPUA SELATAN,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,44.86,72.07,12.74,59.33,27.93,2.33,25.6,3.65,28.47,24.82
+2020,PAPUA SELATAN,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,44.86,72.07,12.74,59.33,27.93,2.33,25.6,3.65,28.47,24.82
+2021,PAPUA SELATAN,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,44.86,72.07,12.74,59.33,27.93,2.33,25.6,3.65,28.47,24.82
+2022,PAPUA SELATAN,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,44.86,72.07,12.74,59.33,27.93,2.33,25.6,3.65,28.47,24.82
+2023,PAPUA SELATAN,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,44.86,72.07,12.74,59.33,27.93,2.33,25.6,3.65,28.47,24.82
+2024,PAPUA SELATAN,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,47.38,74.09,33.58,40.51,36.04,6.34,29.7,3.65,28.47,24.82
+2025,PAPUA SELATAN,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,48.31,74.09,33.58,40.51,36.04,6.34,29.7,4.93,27.79,22.86
+2015,PAPUA TENGAH,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,32.59,82.62,12.3,70.32,30.12,1.49,28.63,5.27,34.86,29.59
+2016,PAPUA TENGAH,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,32.59,82.62,12.3,70.32,30.12,1.49,28.63,5.27,34.86,29.59
+2017,PAPUA TENGAH,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,32.59,82.62,12.3,70.32,30.12,1.49,28.63,5.27,34.86,29.59
+2018,PAPUA TENGAH,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,32.59,82.62,12.3,70.32,30.12,1.49,28.63,5.27,34.86,29.59
+2019,PAPUA TENGAH,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,32.59,82.62,12.3,70.32,30.12,1.49,28.63,5.27,34.86,29.59
+2020,PAPUA TENGAH,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,32.59,82.62,12.3,70.32,30.12,1.49,28.63,5.27,34.86,29.59
+2021,PAPUA TENGAH,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,32.59,82.62,12.3,70.32,30.12,1.49,28.63,5.27,34.86,29.59
+2022,PAPUA TENGAH,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,32.59,82.62,12.3,70.32,30.12,1.49,28.63,5.27,34.86,29.59
+2023,PAPUA TENGAH,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,32.59,82.62,12.3,70.32,30.12,1.49,28.63,5.27,34.86,29.59
+2024,PAPUA TENGAH,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,32.59,82.62,12.3,70.32,30.12,1.49,28.63,5.27,34.86,29.59
+2025,PAPUA TENGAH,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,33.73,82.62,12.3,70.32,30.12,1.49,28.63,6.54,39.14,32.6
+2015,PAPUA PEGUNUNGAN,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,20.63,41.86,4.15,37.71,17.27,1.13,16.14,12.11,31.0,18.89
+2016,PAPUA PEGUNUNGAN,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,20.63,41.86,4.15,37.71,17.27,1.13,16.14,12.11,31.0,18.89
+2017,PAPUA PEGUNUNGAN,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,20.63,41.86,4.15,37.71,17.27,1.13,16.14,12.11,31.0,18.89
+2018,PAPUA PEGUNUNGAN,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,20.63,41.86,4.15,37.71,17.27,1.13,16.14,12.11,31.0,18.89
+2019,PAPUA PEGUNUNGAN,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,20.63,41.86,4.15,37.71,17.27,1.13,16.14,12.11,31.0,18.89
+2020,PAPUA PEGUNUNGAN,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,20.63,41.86,4.15,37.71,17.27,1.13,16.14,12.11,31.0,18.89
+2021,PAPUA PEGUNUNGAN,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,20.63,41.86,4.15,37.71,17.27,1.13,16.14,12.11,31.0,18.89
+2022,PAPUA PEGUNUNGAN,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,20.63,41.86,4.15,37.71,17.27,1.13,16.14,12.11,31.0,18.89
+2023,PAPUA PEGUNUNGAN,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,20.63,41.86,4.15,37.71,17.27,1.13,16.14,12.11,31.0,18.89
+2024,PAPUA PEGUNUNGAN,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,20.63,41.86,4.15,37.71,17.27,1.13,16.14,12.11,31.0,18.89
+2025,PAPUA PEGUNUNGAN,Maluku & Papua,Klaster 3: Kritis Infrastruktur & Tertinggal,22.0,41.86,4.15,37.71,17.27,1.13,16.14,13.06,30.25,17.19

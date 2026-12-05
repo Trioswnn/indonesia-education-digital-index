@@ -1,0 +1,1848 @@
+[
+  {
+    "judul": "Persentase Rumah Tangga yang Memiliki/Menguasai Komputer Menurut Provinsi dan Klasifikasi Daerah",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014",
+          "2013",
+          "2012"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Perkotaan",
+          "Perdesaan",
+          "Perkotaan+Perdesaan"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2012,
+      "tahun_maks": 2024,
+      "jumlah_tahun": 13,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Perkotaan",
+        "Perdesaan",
+        "Perkotaan+Perdesaan"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Rumah Tangga yang Memiliki/Menguasai Komputer Menurut Provinsi dan Sumber Penerangan Rumah Tangga",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Listrik PLN",
+          "Listrik Non-PLN",
+          "Tanpa Listrik"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2014,
+      "tahun_maks": 2023,
+      "jumlah_tahun": 10,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Listrik PLN",
+        "Listrik Non-PLN",
+        "Tanpa Listrik"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk yang Menggunakan Komputer menurut Provinsi dan Klasifikasi Daerah",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Perkotaan",
+          "Perdesaan",
+          "Perkotaan+Perdesaan"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2015,
+      "tahun_maks": 2024,
+      "jumlah_tahun": 10,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Perkotaan",
+        "Perdesaan",
+        "Perkotaan+Perdesaan"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk yang Menggunakan Komputer menurut Provinsi dan Jenis Kelamin",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Laki-Laki",
+          "Perempuan",
+          "Laki-laki + Perempuan"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2017,
+      "tahun_maks": 2023,
+      "jumlah_tahun": 7,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Laki-Laki",
+        "Perempuan",
+        "Laki-laki + Perempuan"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "4.4.1.(b) Proporsi Remaja Dan Dewasa Usia 15-59 Tahun Dengan Keterampilan Teknologi Informasi Dan Komputer (TIK) Menurut Status Disabilitas",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2024",
+          "2023",
+          "2022"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Non-disabilitas",
+          "Disabilitas",
+          "Total"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "Non-disabilitas",
+          "Disabilitas",
+          "Total"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2022,
+      "tahun_maks": 2024,
+      "jumlah_tahun": 3,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Non-disabilitas",
+        "Disabilitas",
+        "Total"
+      ],
+      "jumlah_judul_baris": 3,
+      "contoh_judul_baris": [
+        "Non-disabilitas",
+        "Disabilitas",
+        "Total"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  },
+  {
+    "judul": "4.4.1.(b) Proporsi Remaja Dan Dewasa Usia 15-59 Tahun Dengan Keterampilan Teknologi Informasi Dan Komputer (TIK) Menurut Kelompok Pengeluaran",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2025",
+          "2024",
+          "2023",
+          "2022"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "40% terbawah",
+          "40% menengah",
+          "20% teratas",
+          "Total"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "40% terbawah",
+          "40% menengah",
+          "20% teratas",
+          "Total"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2022,
+      "tahun_maks": 2025,
+      "jumlah_tahun": 4,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "40% terbawah",
+        "40% menengah",
+        "20% teratas",
+        "Total"
+      ],
+      "jumlah_judul_baris": 4,
+      "contoh_judul_baris": [
+        "40% terbawah",
+        "40% menengah",
+        "20% teratas",
+        "Total"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  },
+  {
+    "judul": "4.4.1.(a) Proporsi Remaja Dan Dewasa Usia 15-24 Tahun Dengan Keterampilan Teknologi Informasi Dan Komputer (TIK) Menurut Kelompok Pengeluaran",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2025",
+          "2024",
+          "2023",
+          "2022"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "40% terbawah",
+          "40% menengah",
+          "20% teratas",
+          "Total"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "40% terbawah",
+          "40% menengah",
+          "20% teratas",
+          "Total"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2022,
+      "tahun_maks": 2025,
+      "jumlah_tahun": 4,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "40% terbawah",
+        "40% menengah",
+        "20% teratas",
+        "Total"
+      ],
+      "jumlah_judul_baris": 4,
+      "contoh_judul_baris": [
+        "40% terbawah",
+        "40% menengah",
+        "20% teratas",
+        "Total"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  },
+  {
+    "judul": "4.4.1.(a) Proporsi Remaja Dan Dewasa Usia 15-24 Tahun Dengan Keterampilan Teknologi Informasi Dan Komputer (TIK) Menurut Status Disabilitas",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2024",
+          "2023",
+          "2022"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Non-disabilitas",
+          "Disabilitas",
+          "Total"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "Non-disabilitas",
+          "Disabilitas",
+          "Total"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2022,
+      "tahun_maks": 2024,
+      "jumlah_tahun": 3,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Non-disabilitas",
+        "Disabilitas",
+        "Total"
+      ],
+      "jumlah_judul_baris": 3,
+      "contoh_judul_baris": [
+        "Non-disabilitas",
+        "Disabilitas",
+        "Total"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  },
+  {
+    "judul": "4.4.1.(b) Proporsi Remaja Dan Dewasa Usia 15-59 Tahun Dengan Keterampilan Teknologi Informasi Dan Komputer (TIK) Menurut Provinsi",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2025",
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2015,
+      "tahun_maks": 2025,
+      "jumlah_tahun": 11,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI",
+        "SUMATERA SELATAN",
+        "BENGKULU",
+        "LAMPUNG",
+        "KEP. BANGKA BELITUNG",
+        "KEP. RIAU",
+        "DKI JAKARTA",
+        "JAWA BARAT",
+        "JAWA TENGAH",
+        "DI YOGYAKARTA",
+        "JAWA TIMUR",
+        "BANTEN",
+        "BALI",
+        "NUSA TENGGARA BARAT",
+        "NUSA TENGGARA TIMUR",
+        "KALIMANTAN BARAT",
+        "KALIMANTAN TENGAH",
+        "KALIMANTAN SELATAN",
+        "KALIMANTAN TIMUR",
+        "KALIMANTAN UTARA",
+        "SULAWESI UTARA",
+        "SULAWESI TENGAH",
+        "SULAWESI SELATAN",
+        "SULAWESI TENGGARA",
+        "GORONTALO",
+        "SULAWESI BARAT",
+        "MALUKU",
+        "MALUKU UTARA",
+        "PAPUA BARAT",
+        "PAPUA BARAT DAYA",
+        "PAPUA",
+        "PAPUA SELATAN",
+        "PAPUA TENGAH",
+        "PAPUA PEGUNUNGAN",
+        "INDONESIA"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "4.4.1.(b) Proporsi Remaja Dan Dewasa Usia 15-59 Tahun Dengan Keterampilan Teknologi Informasi Dan Komputer (TIK) Menurut Kuintil Pengeluaran",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2025",
+          "2024",
+          "2023",
+          "2022",
+          "2018",
+          "2017",
+          "2016",
+          "2015"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Kuintil 1",
+          "Kuintil 2",
+          "Kuintil 3",
+          "Kuintil 4",
+          "Kuintil 5"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "Kuintil 1",
+          "Kuintil 2",
+          "Kuintil 3",
+          "Kuintil 4",
+          "Kuintil 5"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2015,
+      "tahun_maks": 2025,
+      "jumlah_tahun": 8,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Kuintil 1",
+        "Kuintil 2",
+        "Kuintil 3",
+        "Kuintil 4",
+        "Kuintil 5"
+      ],
+      "jumlah_judul_baris": 5,
+      "contoh_judul_baris": [
+        "Kuintil 1",
+        "Kuintil 2",
+        "Kuintil 3",
+        "Kuintil 4",
+        "Kuintil 5"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  },
+  {
+    "judul": "4.4.1.(b) Proporsi Remaja Dan Dewasa Usia 15-59 Tahun Dengan Keterampilan Teknologi Informasi Dan Komputer (TIK) Menurut Daerah Tempat Tinggal",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2025",
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014",
+          "2013",
+          "2012",
+          "2011"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Perkotaan",
+          "Perdesaan",
+          "Perkotaan + Perdesaan"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "Perkotaan",
+          "Perdesaan",
+          "Perkotaan + Perdesaan"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2011,
+      "tahun_maks": 2025,
+      "jumlah_tahun": 15,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Perkotaan",
+        "Perdesaan",
+        "Perkotaan + Perdesaan"
+      ],
+      "jumlah_judul_baris": 3,
+      "contoh_judul_baris": [
+        "Perkotaan",
+        "Perdesaan",
+        "Perkotaan + Perdesaan"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  },
+  {
+    "judul": "4.4.1.(b) Proporsi Remaja Dan Dewasa Usia 15-59 Tahun Dengan Keterampilan Teknologi Informasi Dan Komputer (TIK) Menurut Jenis Kelamin",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2025",
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014",
+          "2013",
+          "2012",
+          "2011"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Laki-laki",
+          "Perempuan",
+          "Laki-laki + Perempuan"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "Laki-laki",
+          "Perempuan",
+          "Laki-laki + Perempuan"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2011,
+      "tahun_maks": 2025,
+      "jumlah_tahun": 15,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Laki-laki",
+        "Perempuan",
+        "Laki-laki + Perempuan"
+      ],
+      "jumlah_judul_baris": 3,
+      "contoh_judul_baris": [
+        "Laki-laki",
+        "Perempuan",
+        "Laki-laki + Perempuan"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  },
+  {
+    "judul": "4.4.1.(a) Proporsi Remaja Dan Dewasa Usia 15-24 Tahun Dengan Keterampilan Teknologi Informasi Dan Komputer (TIK) Menurut Provinsi",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2025",
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2015,
+      "tahun_maks": 2025,
+      "jumlah_tahun": 11,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI",
+        "SUMATERA SELATAN",
+        "BENGKULU",
+        "LAMPUNG",
+        "KEP. BANGKA BELITUNG",
+        "KEP. RIAU",
+        "DKI JAKARTA",
+        "JAWA BARAT",
+        "JAWA TENGAH",
+        "DI YOGYAKARTA",
+        "JAWA TIMUR",
+        "BANTEN",
+        "BALI",
+        "NUSA TENGGARA BARAT",
+        "NUSA TENGGARA TIMUR",
+        "KALIMANTAN BARAT",
+        "KALIMANTAN TENGAH",
+        "KALIMANTAN SELATAN",
+        "KALIMANTAN TIMUR",
+        "KALIMANTAN UTARA",
+        "SULAWESI UTARA",
+        "SULAWESI TENGAH",
+        "SULAWESI SELATAN",
+        "SULAWESI TENGGARA",
+        "GORONTALO",
+        "SULAWESI BARAT",
+        "MALUKU",
+        "MALUKU UTARA",
+        "PAPUA BARAT",
+        "PAPUA BARAT DAYA",
+        "PAPUA",
+        "PAPUA SELATAN",
+        "PAPUA TENGAH",
+        "PAPUA PEGUNUNGAN",
+        "INDONESIA"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "4.4.1.(a) Proporsi Remaja Dan Dewasa Usia 15-24 Tahun Dengan Keterampilan Teknologi Informasi Dan Komputer (TIK) Menurut Kuintil Pengeluaran",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2025",
+          "2024",
+          "2023",
+          "2022",
+          "2018",
+          "2017",
+          "2016",
+          "2015"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Kuintil 1",
+          "Kuintil 2",
+          "Kuintil 3",
+          "Kuintil 4",
+          "Kuintil 5"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "Kuintil 1",
+          "Kuintil 2",
+          "Kuintil 3",
+          "Kuintil 4",
+          "Kuintil 5"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2015,
+      "tahun_maks": 2025,
+      "jumlah_tahun": 8,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Kuintil 1",
+        "Kuintil 2",
+        "Kuintil 3",
+        "Kuintil 4",
+        "Kuintil 5"
+      ],
+      "jumlah_judul_baris": 5,
+      "contoh_judul_baris": [
+        "Kuintil 1",
+        "Kuintil 2",
+        "Kuintil 3",
+        "Kuintil 4",
+        "Kuintil 5"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  },
+  {
+    "judul": "4.4.1.(a) Proporsi Remaja Dan Dewasa Usia 15-24 Tahun Dengan Keterampilan Teknologi Informasi Dan Komputer (TIK) Menurut Daerah Tempat Tinggal",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2025",
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014",
+          "2013",
+          "2012",
+          "2011"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Perkotaan",
+          "Perdesaan",
+          "Perkotaan+Perdesaan"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "Perkotaan",
+          "Perdesaan",
+          "Perkotaan+Perdesaan"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2011,
+      "tahun_maks": 2025,
+      "jumlah_tahun": 15,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Perkotaan",
+        "Perdesaan",
+        "Perkotaan+Perdesaan"
+      ],
+      "jumlah_judul_baris": 3,
+      "contoh_judul_baris": [
+        "Perkotaan",
+        "Perdesaan",
+        "Perkotaan+Perdesaan"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  },
+  {
+    "judul": "4.4.1.(a) Proporsi Remaja Dan Dewasa Usia 15-24 Tahun Dengan Keterampilan Teknologi Informasi Dan Komputer (TIK) Menurut Jenis Kelamin",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2025",
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014",
+          "2013",
+          "2012",
+          "2011"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Laki-laki",
+          "Perempuan",
+          "Laki-laki + Perempuan"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "Laki-laki",
+          "Perempuan",
+          "Laki-laki + Perempuan"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2011,
+      "tahun_maks": 2025,
+      "jumlah_tahun": 15,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Laki-laki",
+        "Perempuan",
+        "Laki-laki + Perempuan"
+      ],
+      "jumlah_judul_baris": 3,
+      "contoh_judul_baris": [
+        "Laki-laki",
+        "Perempuan",
+        "Laki-laki + Perempuan"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  },
+  {
+    "judul": "Jumlah Pejabat Fungsional Statistisi Dan Pranata Komputer Pada Kementerian/Lembaga",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2019",
+          "2018",
+          "2017",
+          "2016"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Pejabat Fungsional Statistisi Dan Pranata Komputer"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "Pejabat Fungsional Statistisi Dan Pranata Komputer"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2016,
+      "tahun_maks": 2019,
+      "jumlah_tahun": 4,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Pejabat Fungsional Statistisi Dan Pranata Komputer"
+      ],
+      "jumlah_judul_baris": 1,
+      "contoh_judul_baris": [
+        "Pejabat Fungsional Statistisi Dan Pranata Komputer"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  },
+  {
+    "judul": "Persentase Kementerian/Lembaga Yang Sudah Memiliki Pejabat Fungsional Statistisi Dan/Atau Pranata Komputer",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2019",
+          "2018",
+          "2017"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Kementerian/Lembaga yang sudah memiliki pejabat fungsional statistisi dan/atau pranata komputer"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "Kementerian/Lembaga yang sudah memiliki pejabat fungsional statistisi dan/atau pranata komputer"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2017,
+      "tahun_maks": 2019,
+      "jumlah_tahun": 3,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Kementerian/Lembaga yang sudah memiliki pejabat fungsional statistisi dan/atau pranata komputer"
+      ],
+      "jumlah_judul_baris": 1,
+      "contoh_judul_baris": [
+        "Kementerian/Lembaga yang sudah memiliki pejabat fungsional statistisi dan/atau pranata komputer"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  },
+  {
+    "judul": "Persentase Terpenuhinya Kebutuhan Pejabat Fungsional Statistisi Dan Pranata Komputer Kementerian Lembaga",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2019",
+          "2018",
+          "2017"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Terpenuhinya kebutuhan pejabat fungsional statistisi dan pranata komputer Kementerian Lembaga"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "Terpenuhinya kebutuhan pejabat fungsional statistisi dan pranata komputer Kementerian Lembaga"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2017,
+      "tahun_maks": 2019,
+      "jumlah_tahun": 3,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Terpenuhinya kebutuhan pejabat fungsional statistisi dan pranata komputer Kementerian Lembaga"
+      ],
+      "jumlah_judul_baris": 1,
+      "contoh_judul_baris": [
+        "Terpenuhinya kebutuhan pejabat fungsional statistisi dan pranata komputer Kementerian Lembaga"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  },
+  {
+    "judul": "Proporsi Sekolah dengan Akses Komputer",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "SD",
+          "SMP",
+          "SMA",
+          "SMK"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "SD",
+          "SMP",
+          "SMA",
+          "SMK"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2015,
+      "tahun_maks": 2022,
+      "jumlah_tahun": 8,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "SD",
+        "SMP",
+        "SMA",
+        "SMK"
+      ],
+      "jumlah_judul_baris": 4,
+      "contoh_judul_baris": [
+        "SD",
+        "SMP",
+        "SMA",
+        "SMK"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  }
+]

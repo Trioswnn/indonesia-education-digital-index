@@ -1,0 +1,7 @@
+Target_Y,R2,Intercept,Baseline_Mean_Y,X1_Name,Beta_X1,Std_Beta_X1,P_Val_X1,X2_Name,Beta_X2,Std_Beta_X2,P_Val_X2,X3_Name,Beta_X3,Std_Beta_X3,P_Val_X3
+IPM,0.9344,38.6893,73.5,RLS,1.8366,0.4412,0.0,Keterampilan_TIK_Pemuda,0.1295,0.4648,0.0,Tingkat_Penyelesaian_SMA,0.1089,0.2224,0.0002
+Tenaga_Kerja_Formal,0.6759,-29.0381,40.54,RLS,4.7883,0.4966,0.0027,Keterampilan_TIK_Pemuda,0.1994,0.309,0.0303,Tingkat_Penyelesaian_SMA,0.1471,0.1297,0.2796
+Kemiskinan_P0,0.7668,43.4735,10.66,RLS,-0.0393,-0.0076,0.9537,Keterampilan_TIK_Pemuda,-0.2607,-0.7545,0.0,Tingkat_Penyelesaian_SMA,-0.1427,-0.235,0.025
+Pemuda_NEET,0.2269,29.3168,21.15,RLS,1.7843,0.4374,0.0734,Keterampilan_TIK_Pemuda,-0.1187,-0.4347,0.0472,Tingkat_Penyelesaian_SMA,-0.2061,-0.4295,0.0244
+Jumlah_Penduduk_Miskin_Ribu,0.1332,1103.7784,633.02,RLS,-384.5422,-0.5021,0.0532,Keterampilan_TIK_Pemuda,24.2535,0.4732,0.0417,Tingkat_Penyelesaian_SMA,11.8261,0.1313,0.5013
+PDRB_ADHB_Triliun,0.1479,-1598.394,579.55,RLS,-32.5595,-0.0458,0.8549,Keterampilan_TIK_Pemuda,8.2016,0.1724,0.4421,Tingkat_Penyelesaian_SMA,26.7606,0.32,0.1038

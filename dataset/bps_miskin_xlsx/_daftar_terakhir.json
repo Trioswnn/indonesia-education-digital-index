@@ -1,0 +1,34 @@
+{
+  "kategori_subjek": "",
+  "subjek": "",
+  "tabel_indikator": [
+    "miskin"
+  ],
+  "judul": [
+    "Garis Kemiskinan (Rupiah/Kapita/Bulan) Menurut Daerah",
+    "Jumlah Penduduk Miskin Menurut Wilayah",
+    "Persentase Penduduk Miskin (P0) Menurut Daerah",
+    "Jumlah Penduduk Miskin (Ribu Jiwa) Menurut Provinsi dan Daerah",
+    "Persentase Penduduk Miskin (P0) Menurut Provinsi dan Daerah",
+    "Garis Kemiskinan (Rupiah/Kapita/Bulan) Menurut Provinsi dan Daerah",
+    "Indeks Kedalaman Kemiskinan (P1) Menurut Daerah",
+    "Indeks Keparahan Kemiskinan (P2) Menurut Daerah",
+    "Indeks Kedalaman Kemiskinan (P1) Menurut Provinsi dan Daerah",
+    "Indeks Keparahan Kemiskinan (P2) Menurut Provinsi dan Daerah",
+    "Garis Kemiskinan Makanan (Rupiah/Kapita/Bulan) Menurut Provinsi dan Daerah",
+    "Garis Kemiskinan Non-Makanan (Rupiah/Kapita/Bulan) Menurut Provinsi dan Daerah",
+    "Jumlah Penduduk Miskin (Ribu Jiwa) Menurut Kabupaten/Kota",
+    "Persentase Penduduk Miskin (P0) Menurut Kabupaten/Kota",
+    "Indeks Kedalaman Kemiskinan (P1) Menurut Kabupaten/Kota",
+    "Indeks Keparahan Kemiskinan (P2) Menurut Kabupaten/Kota",
+    "Garis Kemiskinan Menurut Kabupaten/Kota",
+    "Persentase Penduduk Yang Hidup di Bawah Garis Kemiskinan Nasional, Menurut Jenis Kelamin",
+    "Persentase Penduduk Yang Hidup di Bawah Garis Kemiskinan Nasional, Menurut Kelompok Umur",
+    "10.1.1.(b) Persentase Penduduk Yang Hidup di Bawah Garis Kemiskinan Nasional, Menurut Kelompok Umur",
+    "10.1.1.(b) Persentase Penduduk Yang Hidup di Bawah Garis Kemiskinan Nasional, Menurut Status Disabilitas",
+    "10.1.1.(f) Persentase Penduduk Miskin di Daerah Tertinggal Menurut Kabupaten Tertinggal",
+    "10.1.1.(b) Persentase Penduduk Yang Hidup di Bawah Garis Kemiskinan Nasional Menurut Jenis Kelamin Kepala Rumah Tangga",
+    "Persentase Penduduk Miskin Di Daerah Tertinggal",
+    "Proporsi Penduduk Yang Hidup Di Bawah Garis Kemiskinan Internasional (1,90 USD Per Hari)"
+  ]
+}

@@ -1,0 +1,4544 @@
+[
+  {
+    "judul": "Persentase Penduduk Usia 5 tahun ke atas yang Pernah Mengakses Internet dalam 3 Bulan Terakhir Menurut Provinsi dan Jenis Kelamin",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Laki-laki",
+          "Perempuan"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2014,
+      "tahun_maks": 2023,
+      "jumlah_tahun": 10,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Laki-laki",
+        "Perempuan"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Rumah Tangga yang Pernah Mengakses Internet dalam 3 Bulan Terakhir Menurut Provinsi dan Klasifikasi Daerah",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014",
+          "2013",
+          "2012",
+          "2011",
+          "2010",
+          "2009"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Perkotaan",
+          "Perdesaan",
+          "Perkotaan+Perdesaan"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2009,
+      "tahun_maks": 2024,
+      "jumlah_tahun": 16,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Perkotaan",
+        "Perdesaan",
+        "Perkotaan+Perdesaan"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Rumah Tangga yang Pernah Mengakses Internet dalam 3 Bulan Terakhir Menurut Media Akses",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2017",
+          "2016",
+          "2015",
+          "2014",
+          "2013",
+          "2012",
+          "2011",
+          "2010",
+          "2008"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Komputer",
+          "Laptop",
+          "Telepon Seluler",
+          "Lainnya"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "Komputer",
+          "Laptop",
+          "Telepon Seluler",
+          "Lainnya"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2008,
+      "tahun_maks": 2023,
+      "jumlah_tahun": 14,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Komputer",
+        "Laptop",
+        "Telepon Seluler",
+        "Lainnya"
+      ],
+      "jumlah_judul_baris": 4,
+      "contoh_judul_baris": [
+        "Komputer",
+        "Laptop",
+        "Telepon Seluler",
+        "Lainnya"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  },
+  {
+    "judul": "Rata-Rata Banyaknya Anggota Rumah Tangga yang Pernah Mengakses Internet Dari Rumah Tangga yang Pernah Mengkases Internet dalam 3 Bulan Terakhir Menurut Provinsi dan Klasifikasi Daerah",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014",
+          "2013",
+          "2012"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Perkotaan",
+          "Perdesaan",
+          "Perkotaan+Perdesaan"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2012,
+      "tahun_maks": 2023,
+      "jumlah_tahun": 12,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Perkotaan",
+        "Perdesaan",
+        "Perkotaan+Perdesaan"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 5 Tahun ke Atas yang Pernah Mengakses Internet dalam 3 Bulan Terakhir Menurut Provinsi dan Klasifikasi Daerah",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Perkotaan",
+          "Perdesaan",
+          "Perkotaan+Perdesaan"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2014,
+      "tahun_maks": 2024,
+      "jumlah_tahun": 11,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Perkotaan",
+        "Perdesaan",
+        "Perkotaan+Perdesaan"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 5 Tahun ke Atas  yang Pernah Mengakses Internet dalam 3 Bulan Terakhir Menurut Provinsi dan Media",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2017",
+          "2016",
+          "2015",
+          "2014",
+          "2013",
+          "2012"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Komputer",
+          "Laptop",
+          "Telepon Seluler",
+          "Lainnya"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2012,
+      "tahun_maks": 2024,
+      "jumlah_tahun": 12,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Komputer",
+        "Laptop",
+        "Telepon Seluler",
+        "Lainnya"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 5 Tahun ke Atas yang Pernah Mengakses Internet dalam 3 Bulan Terakhir Menurut Provinsi dan Kelompok Umur",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014",
+          "2013",
+          "2012"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "5-12",
+          "13-15",
+          "16-18",
+          "19-24",
+          "25+"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2012,
+      "tahun_maks": 2024,
+      "jumlah_tahun": 13,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "5-12",
+        "13-15",
+        "16-18",
+        "19-24",
+        "25+"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 5 Tahun ke Atas yang Pernah Mengakses Internet dalam 3 Bulan Terakhir Menurut Provinsi dan Jenjang Pendidikan Tertinggi yang Ditamatkan",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014",
+          "2013",
+          "2012"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Tidak Punya",
+          "SD",
+          "SMP",
+          "SMA",
+          "D1-D3",
+          "S1 ke atas"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2012,
+      "tahun_maks": 2024,
+      "jumlah_tahun": 13,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Tidak Punya",
+        "SD",
+        "SMP",
+        "SMA",
+        "D1-D3",
+        "S1 ke atas"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 5 Tahun Ke Atas yang Pernah Mengakses Internet dalam 3 Bulan Terakhir untuk Kelompok Umur 5-12 tahun Menurut Provinsi dan Jenis Kelamin",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Laki-Laki",
+          "Perempuan",
+          "Laki-laki + Perempuan"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2014,
+      "tahun_maks": 2023,
+      "jumlah_tahun": 10,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Laki-Laki",
+        "Perempuan",
+        "Laki-laki + Perempuan"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 10 Tahun ke Atas yang Pernah Mengakses Internet dalam 3 Bulan Terakhir Menurut Provinsi dan Jenis Kegiatan Utama",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014",
+          "2013",
+          "2012"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Bekerja",
+          "Sekolah",
+          "Mengurus Rumah Tangga",
+          "Lainnya"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2012,
+      "tahun_maks": 2023,
+      "jumlah_tahun": 12,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Bekerja",
+        "Sekolah",
+        "Mengurus Rumah Tangga",
+        "Lainnya"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 5 Tahun Ke Atas yang Pernah Mengakses Internet dalam 3 Bulan Terakhir untuk Kelompok Umur 13-15 tahun Menurut Provinsi dan Jenis Kelamin",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Laki-Laki",
+          "Perempuan",
+          "Laki-laki + Perempuan"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2014,
+      "tahun_maks": 2023,
+      "jumlah_tahun": 10,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Laki-Laki",
+        "Perempuan",
+        "Laki-laki + Perempuan"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 5 Tahun Ke Atas yang Pernah Mengakses Internet dalam 3 Bulan Terakhir untuk Kelompok Umur 16-18 tahun Menurut Provinsi dan Jenis Kelamin",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Laki-Laki",
+          "Perempuan",
+          "Laki-laki + Perempuan"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": null,
+      "tahun_maks": null,
+      "jumlah_tahun": 0,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Laki-Laki",
+        "Perempuan",
+        "Laki-laki + Perempuan"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 5 Tahun Ke Atas yang Pernah Mengakses Internet dalam 3 Bulan Terakhir untuk Kelompok Umur 19-24 tahun Menurut Provinsi dan Jenis Kelamin",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Laki-Laki",
+          "Perempuan",
+          "Laki-laki + Perempuan"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2014,
+      "tahun_maks": 2023,
+      "jumlah_tahun": 10,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Laki-Laki",
+        "Perempuan",
+        "Laki-laki + Perempuan"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 5 Tahun Ke Atas yang Pernah Mengakses Internet dalam 3 Bulan Terakhir untuk Kelompok Umur 25+ tahun Menurut Provinsi dan Jenis Kelamin",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Laki-Laki",
+          "Perempuan",
+          "Laki-laki + Perempuan"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2014,
+      "tahun_maks": 2023,
+      "jumlah_tahun": 10,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Laki-Laki",
+        "Perempuan",
+        "Laki-laki + Perempuan"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 5 Tahun Ke Atas yang Pernah Mengakses Internet dalam 3 Bulan Terakhir untuk Kelompok Umur => 5 Tahun Menurut Provinsi dan Jenis Kelamin",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Laki-Laki",
+          "Perempuan",
+          "Laki-laki + Perempuan"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2014,
+      "tahun_maks": 2024,
+      "jumlah_tahun": 11,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Laki-Laki",
+        "Perempuan",
+        "Laki-laki + Perempuan"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 5 Tahun ke Atas yang Pernah Mengakses Internet dalam 3 Bulan Terakhir Menurut Provinsi, Jenjang Pendidikan Tertinggi yang Ditamatkan (Laki-laki)",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Tidak Punya",
+          "SD",
+          "SMP",
+          "SMA",
+          "D1-D3",
+          "S1 ke atas",
+          "Total"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2014,
+      "tahun_maks": 2020,
+      "jumlah_tahun": 7,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Tidak Punya",
+        "SD",
+        "SMP",
+        "SMA",
+        "D1-D3",
+        "S1 ke atas",
+        "Total"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 10 Tahun ke Atas yang Pernah Mengakses Internet dalam 3 Bulan Terakhir Menurut Provinsi dan Kelompok Lapangan Usaha",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014",
+          "2013",
+          "2012"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Pertanian, Kehutanan, dan Perikanan",
+          "Pertambangan dan Penggalian",
+          "Industri Pengolahan",
+          "Listrik, Air, dan Gas",
+          "Konstruksi",
+          "Perdagangan, Hotel, dan Restoran",
+          "Angkutan, Pergudangan, dan Komunikasi",
+          "Keuangan dan Asuransi",
+          "Jasa Kemasyarakatan",
+          "Lainnya"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2012,
+      "tahun_maks": 2022,
+      "jumlah_tahun": 11,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Pertanian, Kehutanan, dan Perikanan",
+        "Pertambangan dan Penggalian",
+        "Industri Pengolahan",
+        "Listrik, Air, dan Gas",
+        "Konstruksi",
+        "Perdagangan, Hotel, dan Restoran",
+        "Angkutan, Pergudangan, dan Komunikasi",
+        "Keuangan dan Asuransi",
+        "Jasa Kemasyarakatan",
+        "Lainnya"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 5 Tahun ke Atas yang Pernah Mengakses Internet dalam 3 Bulan Terakhir Menurut Provinsi, Jenjang Pendidikan Tertinggi yang Ditamatkan (Perempuan)",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Tidak Punya",
+          "SD",
+          "SMP",
+          "SMA",
+          "D1-D3",
+          "S1 ke atas",
+          "Total"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2014,
+      "tahun_maks": 2019,
+      "jumlah_tahun": 6,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Tidak Punya",
+        "SD",
+        "SMP",
+        "SMA",
+        "D1-D3",
+        "S1 ke atas",
+        "Total"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 5 Tahun ke Atas yang Pernah Mengakses Internet dalam 3 Bulan Terakhir Menurut Provinsi dan Lokasi",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2017",
+          "2016",
+          "2015"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Rumah Sendiri",
+          "Bukan Rumah Sendiri",
+          "Kantor",
+          "Sekolah",
+          "Tempat Umum",
+          "Dalam Kendaraan yang Bergerak"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2015,
+      "tahun_maks": 2024,
+      "jumlah_tahun": 9,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Rumah Sendiri",
+        "Bukan Rumah Sendiri",
+        "Kantor",
+        "Sekolah",
+        "Tempat Umum",
+        "Dalam Kendaraan yang Bergerak"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Rumah Tangga yang Pernah Mengakses Internet dalam 3 Bulan Terakhir Menurut Lokasi",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2017",
+          "2016",
+          "2015"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Rumah Sendiri",
+          "Bukan Rumah Sendiri",
+          "Kantor",
+          "Sekolah",
+          "Tempat Umum",
+          "Dalam Kendaraan yang Bergerak"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "Rumah Sendiri",
+          "Bukan Rumah Sendiri",
+          "Kantor",
+          "Sekolah",
+          "Tempat Umum",
+          "Dalam Kendaraan yang Bergerak"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2015,
+      "tahun_maks": 2024,
+      "jumlah_tahun": 9,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Rumah Sendiri",
+        "Bukan Rumah Sendiri",
+        "Kantor",
+        "Sekolah",
+        "Tempat Umum",
+        "Dalam Kendaraan yang Bergerak"
+      ],
+      "jumlah_judul_baris": 6,
+      "contoh_judul_baris": [
+        "Rumah Sendiri",
+        "Bukan Rumah Sendiri",
+        "Kantor",
+        "Sekolah",
+        "Tempat Umum"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Berumur 5 Tahun ke Atas yang Mengakses Internet Selama Tiga Bulan Terakhir  menurut Provinsi dan Tipe Daerah",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2012"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Perkotaan",
+          "Perdesaan",
+          "Perkotaan+Perdesaan"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2012,
+      "tahun_maks": 2024,
+      "jumlah_tahun": 7,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Perkotaan",
+        "Perdesaan",
+        "Perkotaan+Perdesaan"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 5 Tahun ke Atas yang Pernah Mengakses Internet dalam 3 Bulan Terakhir Menurut Kelompok Umur",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014",
+          "2013",
+          "2012",
+          "2011",
+          "2010"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "5-12",
+          "13-15",
+          "16-18",
+          "19-24",
+          "25+"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "5-12",
+          "13-15",
+          "16-18",
+          "19-24",
+          "25+"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2010,
+      "tahun_maks": 2024,
+      "jumlah_tahun": 15,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "5-12",
+        "13-15",
+        "16-18",
+        "19-24",
+        "25+"
+      ],
+      "jumlah_judul_baris": 5,
+      "contoh_judul_baris": [
+        "5-12",
+        "13-15",
+        "16-18",
+        "19-24",
+        "25+"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 5 Tahun ke Atas yang Pernah Mengakses Internet dalam 3 Bulan Terakhir Menurut Media",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2017",
+          "2016",
+          "2015",
+          "2014",
+          "2013",
+          "2012",
+          "2011",
+          "2010"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Komputer",
+          "Laptop",
+          "Telepon Seluler",
+          "Lainnya"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "Komputer",
+          "Laptop",
+          "Telepon Seluler",
+          "Lainnya"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2010,
+      "tahun_maks": 2024,
+      "jumlah_tahun": 14,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Komputer",
+        "Laptop",
+        "Telepon Seluler",
+        "Lainnya"
+      ],
+      "jumlah_judul_baris": 4,
+      "contoh_judul_baris": [
+        "Komputer",
+        "Laptop",
+        "Telepon Seluler",
+        "Lainnya"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 5 Tahun ke Atas yang Pernah Mengakses Internet dalam 3 Bulan Terakhir Menurut Jenjang Pendidikan Tertinggi yang Ditamatkan",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014",
+          "2013",
+          "2012",
+          "2011",
+          "2010"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Tidak Punya",
+          "SD",
+          "SMP",
+          "SMA",
+          "D1-D3",
+          "S1 ke atas"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "Tidak Punya",
+          "SD",
+          "SMP",
+          "SMA",
+          "D1-D3",
+          "S1 ke atas"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2010,
+      "tahun_maks": 2024,
+      "jumlah_tahun": 15,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Tidak Punya",
+        "SD",
+        "SMP",
+        "SMA",
+        "D1-D3",
+        "S1 ke atas"
+      ],
+      "jumlah_judul_baris": 6,
+      "contoh_judul_baris": [
+        "Tidak Punya",
+        "SD",
+        "SMP",
+        "SMA",
+        "D1-D3"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 5 Tahun ke Atas yang Pernah Mengakses Internet dalam 3 Bulan Terakhir Menurut Lokasi",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2017",
+          "2016",
+          "2015",
+          "2014",
+          "2013",
+          "2012",
+          "2011",
+          "2010"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Rumah Sendiri",
+          "Bukan Rumah Sendiri",
+          "Kantor",
+          "Sekolah",
+          "Warnet",
+          "Tempat Umum",
+          "Dalam Kendaraan yang Bergerak",
+          "Lainnya"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "Rumah Sendiri",
+          "Bukan Rumah Sendiri",
+          "Kantor",
+          "Sekolah",
+          "Warnet",
+          "Tempat Umum",
+          "Dalam Kendaraan yang Bergerak",
+          "Lainnya"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2010,
+      "tahun_maks": 2024,
+      "jumlah_tahun": 14,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Rumah Sendiri",
+        "Bukan Rumah Sendiri",
+        "Kantor",
+        "Sekolah",
+        "Warnet",
+        "Tempat Umum",
+        "Dalam Kendaraan yang Bergerak",
+        "Lainnya"
+      ],
+      "jumlah_judul_baris": 8,
+      "contoh_judul_baris": [
+        "Rumah Sendiri",
+        "Bukan Rumah Sendiri",
+        "Kantor",
+        "Sekolah",
+        "Warnet"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  },
+  {
+    "judul": "Banyaknya Desa/Kelurahan yang Memiliki Fasilitas Internet di Kantor Desa/Lurah menurut Provinsi dan Klasifikasi Daerah",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014",
+          "2013",
+          "2012",
+          "2011",
+          "2010",
+          "2009",
+          "2008",
+          "2007"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Perkotaan",
+          "Perdesaan",
+          "Perkotaan+Perdesaan"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2007,
+      "tahun_maks": 2024,
+      "jumlah_tahun": 18,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Perkotaan",
+        "Perdesaan",
+        "Perkotaan+Perdesaan"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Rumah Tangga yang Pernah Mengakses Internet dalam 3 Bulan Terakhir menurut Provinsi dan Sumber Penerangan Rumah Tangga (Perkotaan)",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Listrik PLN",
+          "Listrik Non-PLN",
+          "Tanpa Listrik"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2014,
+      "tahun_maks": 2023,
+      "jumlah_tahun": 10,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Listrik PLN",
+        "Listrik Non-PLN",
+        "Tanpa Listrik"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Rumah Tangga yang Pernah Mengakses Internet dalam 3 Bulan Terakhir menurut Provinsi dan Sumber Penerangan Rumah Tangga (Perdesaan)",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Listrik PLN",
+          "Listrik Non-PLN",
+          "Tanpa Listrik"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2014,
+      "tahun_maks": 2023,
+      "jumlah_tahun": 10,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Listrik PLN",
+        "Listrik Non-PLN",
+        "Tanpa Listrik"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Rumah Tangga yang Pernah Mengakses Internet dalam 3 Bulan Terakhir menurut Provinsi dan Sumber Penerangan Rumah Tangga (Perkotaan+Perdesaan)",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Listrik PLN",
+          "Listrik Non-PLN",
+          "Tanpa Listrik"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2014,
+      "tahun_maks": 2023,
+      "jumlah_tahun": 10,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Listrik PLN",
+        "Listrik Non-PLN",
+        "Tanpa Listrik"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 5 Tahun ke Atas yang Pernah Mengakses Internet dalam 3 Bulan Terakhir menurut Provinsi dan Partisipasi Sekolah",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Tidak/Belum Pernah Sekolah",
+          "Masih Bersekolah",
+          "Tidak Sekolah Lagi"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2014,
+      "tahun_maks": 2024,
+      "jumlah_tahun": 11,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Tidak/Belum Pernah Sekolah",
+        "Masih Bersekolah",
+        "Tidak Sekolah Lagi"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 5 Tahun ke Atas  yang Pernah Mengakses Internet dalam 3 Bulan Terakhir menurut Provinsi dan Jenjang Pendidikan yang Sedang Diduduki",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "SD",
+          "SMP",
+          "SMA",
+          "D1-D3",
+          "S1 ke atas"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2014,
+      "tahun_maks": 2024,
+      "jumlah_tahun": 11,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "SD",
+        "SMP",
+        "SMA",
+        "D1-D3",
+        "S1 ke atas"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 5 Tahun ke Atas  yang Pernah Mengakses Internet dalam 3 Bulan Terakhir menurut Provinsi dan Kemampuan Membaca",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Dapat Membaca",
+          "Tidak Dapat Membaca"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2014,
+      "tahun_maks": 2023,
+      "jumlah_tahun": 10,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Dapat Membaca",
+        "Tidak Dapat Membaca"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 10 Tahun ke Atas  yang Pernah Mengakses Internet dalam 3 Bulan Terakhir menurut Provinsi dan Status Pekerjaan",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Berusaha Sendiri",
+          "Berusaha Dibantu Buruh Tidak Tetap",
+          "Berusaha Dibantu Buruh Tetap",
+          "Buruh/Karyawan",
+          "Pekerja Bebas",
+          "Pekerja Tidak Dibayar"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2014,
+      "tahun_maks": 2023,
+      "jumlah_tahun": 10,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Berusaha Sendiri",
+        "Berusaha Dibantu Buruh Tidak Tetap",
+        "Berusaha Dibantu Buruh Tetap",
+        "Buruh/Karyawan",
+        "Pekerja Bebas",
+        "Pekerja Tidak Dibayar"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Persentase Penduduk Usia 10 Tahun ke Atas yang Pernah Mengakses Internet dalam 3 Bulan Terakhir Menurut Provinsi dan Lapangan Usaha Utama",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T",
+          "U"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2017,
+      "tahun_maks": 2023,
+      "jumlah_tahun": 7,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Proporsi Penduduk Berumur 5 Tahun ke Atas yang Mengakses Internet Selama Tiga Bulan Terakhir menurut Provinsi dan Jenis Kelamin",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2012"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Laki-Laki",
+          "Perempuan",
+          "Jumlah"
+        ],
+        "select_all_id": [
+          "select-all-characteristic"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2012,
+      "tahun_maks": 2012,
+      "jumlah_tahun": 1,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Laki-Laki",
+        "Perempuan",
+        "Jumlah"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Proporsi Individu Yang Menggunakan Internet Menurut Provinsi",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2015,
+      "tahun_maks": 2019,
+      "jumlah_tahun": 5,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI",
+        "SUMATERA SELATAN",
+        "BENGKULU",
+        "LAMPUNG",
+        "KEP. BANGKA BELITUNG",
+        "KEP. RIAU",
+        "DKI JAKARTA",
+        "JAWA BARAT",
+        "JAWA TENGAH",
+        "DI YOGYAKARTA",
+        "JAWA TIMUR",
+        "BANTEN",
+        "BALI",
+        "NUSA TENGGARA BARAT",
+        "NUSA TENGGARA TIMUR",
+        "KALIMANTAN BARAT",
+        "KALIMANTAN TENGAH",
+        "KALIMANTAN SELATAN",
+        "KALIMANTAN TIMUR",
+        "KALIMANTAN UTARA",
+        "SULAWESI UTARA",
+        "SULAWESI TENGAH",
+        "SULAWESI SELATAN",
+        "SULAWESI TENGGARA",
+        "GORONTALO",
+        "SULAWESI BARAT",
+        "MALUKU",
+        "MALUKU UTARA",
+        "PAPUA BARAT",
+        "PAPUA BARAT DAYA",
+        "PAPUA",
+        "PAPUA SELATAN",
+        "PAPUA TENGAH",
+        "PAPUA PEGUNUNGAN",
+        "INDONESIA"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  },
+  {
+    "judul": "Proporsi Individu Yang Menggunakan Internet Menurut Daerah Tempat Tinggal",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Perkotaan",
+          "Perdesaan",
+          "Perkotaan + Perdesaan"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "Perkotaan",
+          "Perdesaan",
+          "Perkotaan + Perdesaan"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2015,
+      "tahun_maks": 2019,
+      "jumlah_tahun": 5,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Perkotaan",
+        "Perdesaan",
+        "Perkotaan + Perdesaan"
+      ],
+      "jumlah_judul_baris": 3,
+      "contoh_judul_baris": [
+        "Perkotaan",
+        "Perdesaan",
+        "Perkotaan + Perdesaan"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  },
+  {
+    "judul": "Proporsi Individu Yang Menggunakan Internet Menurut Jenis Kelamin",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "Laki - Laki",
+          "Perempuan"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "Laki - Laki",
+          "Perempuan"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2015,
+      "tahun_maks": 2019,
+      "jumlah_tahun": 5,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "Laki - Laki",
+        "Perempuan"
+      ],
+      "jumlah_judul_baris": 2,
+      "contoh_judul_baris": [
+        "Laki - Laki",
+        "Perempuan"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  },
+  {
+    "judul": "Proporsi Individu Yang Menggunakan Internet Menurut Kelompok Umur",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "<15",
+          "15-24",
+          "25-64",
+          "65+"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "<15",
+          "15-24",
+          "25-64",
+          "65+"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2015,
+      "tahun_maks": 2019,
+      "jumlah_tahun": 5,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "<15",
+        "15-24",
+        "25-64",
+        "65+"
+      ],
+      "jumlah_judul_baris": 4,
+      "contoh_judul_baris": [
+        "<15",
+        "15-24",
+        "25-64",
+        "65+"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  },
+  {
+    "judul": "Proporsi Individu Yang Menggunakan Internet Menurut Media untuk Mengakses Internet",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2018",
+          "2017",
+          "2016",
+          "2015"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-year",
+          "select-all-turyear"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "Tahun",
+          "Komputer",
+          "Laptop",
+          "Telepon Seluler",
+          "Lainnya"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2015,
+      "tahun_maks": 2018,
+      "jumlah_tahun": 4,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "2018",
+        "2017",
+        "2016",
+        "2015",
+        "Tahun"
+      ],
+      "jumlah_judul_baris": 9,
+      "contoh_judul_baris": [
+        "2018",
+        "2017",
+        "2016",
+        "2015",
+        "Tahun"
+      ],
+      "level_wilayah_dugaan": "lainnya (cek manual)"
+    }
+  },
+  {
+    "judul": "Persentase pelanggan terlayani jaringan internet akses tetap pitalebar (fixed broadband) terhadap total rumah tangga, menurut provinsi",
+    "status": "ok",
+    "panel": {
+      "Tahun": {
+        "ditemukan": true,
+        "items": [
+          "2019"
+        ],
+        "select_all_id": [
+          "select-all-year"
+        ]
+      },
+      "Turunan Tahun": {
+        "ditemukan": true,
+        "items": [
+          "Tahun"
+        ],
+        "select_all_id": [
+          "select-all-turyear"
+        ]
+      },
+      "Karakteristik": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      },
+      "Judul Baris": {
+        "ditemukan": true,
+        "items": [
+          "ACEH",
+          "SUMATERA UTARA",
+          "SUMATERA BARAT",
+          "RIAU",
+          "JAMBI",
+          "SUMATERA SELATAN",
+          "BENGKULU",
+          "LAMPUNG",
+          "KEP. BANGKA BELITUNG",
+          "KEP. RIAU",
+          "DKI JAKARTA",
+          "JAWA BARAT",
+          "JAWA TENGAH",
+          "DI YOGYAKARTA",
+          "JAWA TIMUR",
+          "BANTEN",
+          "BALI",
+          "NUSA TENGGARA BARAT",
+          "NUSA TENGGARA TIMUR",
+          "KALIMANTAN BARAT",
+          "KALIMANTAN TENGAH",
+          "KALIMANTAN SELATAN",
+          "KALIMANTAN TIMUR",
+          "KALIMANTAN UTARA",
+          "SULAWESI UTARA",
+          "SULAWESI TENGAH",
+          "SULAWESI SELATAN",
+          "SULAWESI TENGGARA",
+          "GORONTALO",
+          "SULAWESI BARAT",
+          "MALUKU",
+          "MALUKU UTARA",
+          "PAPUA BARAT",
+          "PAPUA BARAT DAYA",
+          "PAPUA",
+          "PAPUA SELATAN",
+          "PAPUA TENGAH",
+          "PAPUA PEGUNUNGAN",
+          "INDONESIA"
+        ],
+        "select_all_id": [
+          "select-all-vervar"
+        ]
+      }
+    },
+    "ringkas": {
+      "tahun_min": 2019,
+      "tahun_maks": 2019,
+      "jumlah_tahun": 1,
+      "turunan_tahun": [
+        "Tahun"
+      ],
+      "karakteristik": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI",
+        "SUMATERA SELATAN",
+        "BENGKULU",
+        "LAMPUNG",
+        "KEP. BANGKA BELITUNG",
+        "KEP. RIAU",
+        "DKI JAKARTA",
+        "JAWA BARAT",
+        "JAWA TENGAH",
+        "DI YOGYAKARTA",
+        "JAWA TIMUR",
+        "BANTEN",
+        "BALI",
+        "NUSA TENGGARA BARAT",
+        "NUSA TENGGARA TIMUR",
+        "KALIMANTAN BARAT",
+        "KALIMANTAN TENGAH",
+        "KALIMANTAN SELATAN",
+        "KALIMANTAN TIMUR",
+        "KALIMANTAN UTARA",
+        "SULAWESI UTARA",
+        "SULAWESI TENGAH",
+        "SULAWESI SELATAN",
+        "SULAWESI TENGGARA",
+        "GORONTALO",
+        "SULAWESI BARAT",
+        "MALUKU",
+        "MALUKU UTARA",
+        "PAPUA BARAT",
+        "PAPUA BARAT DAYA",
+        "PAPUA",
+        "PAPUA SELATAN",
+        "PAPUA TENGAH",
+        "PAPUA PEGUNUNGAN",
+        "INDONESIA"
+      ],
+      "jumlah_judul_baris": 39,
+      "contoh_judul_baris": [
+        "ACEH",
+        "SUMATERA UTARA",
+        "SUMATERA BARAT",
+        "RIAU",
+        "JAMBI"
+      ],
+      "level_wilayah_dugaan": "provinsi"
+    }
+  }
+]
